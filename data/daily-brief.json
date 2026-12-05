@@ -1,8 +1,91 @@
 {
-  "generated_at": "2026-12-05T09:03:38.050669Z",
+  "generated_at": "2026-12-05T17:58:57.232902Z",
   "window_hours": 24,
-  "total_items": 18,
+  "total_items": 19,
   "items": [
+    {
+      "story_id": "story_744a5f079271",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "primary_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_zh": null,
+          "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-05T09:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_zh": null,
+          "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "title_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-05T09:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8381,
+      "importance": 0.8381,
+      "importance_score": 0.8381,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8783,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-05T09:00:00Z",
+      "latest_at": "2026-12-05T09:00:00Z",
+      "primary_item": {
+        "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "title_zh": null,
+        "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "title_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T18:18:01.189511Z"
+      }
+    },
     {
       "story_id": "story_d693488d2fd6",
       "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
@@ -48,15 +131,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8269,
-      "importance": 0.8269,
-      "importance_score": 0.8269,
+      "score": 0.8081,
+      "importance": 0.8081,
+      "importance_score": 0.8081,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8604,
+        "recency": 0.7564,
         "story_heat": 0.0
       },
       "category": "official",
@@ -83,173 +166,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
-      }
-    },
-    {
-      "story_id": "story_2e8b8dd0c797",
-      "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "primary_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "08b6e2a3a543db028f6d87ce24ce23b77aa9e519",
-          "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-          "title_zh": "Ash：专为边缘构建的领先物理 AI 模型",
-          "title_en": "Ash: a leading Physical AI model built for the edge",
-          "title_original": "Ash: a leading Physical AI model built for the edge",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T15:30:06Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "08b6e2a3a543db028f6d87ce24ce23b77aa9e519",
-          "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-          "title_zh": "Ash：专为边缘构建的领先物理 AI 模型",
-          "title_en": "Ash: a leading Physical AI model built for the edge",
-          "title_original": "Ash: a leading Physical AI model built for the edge",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T15:30:06Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8197,
-      "importance": 0.8197,
-      "importance_score": 0.8197,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.776,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T15:30:06Z",
-      "latest_at": "2026-12-04T15:30:06Z",
-      "primary_item": {
-        "id": "08b6e2a3a543db028f6d87ce24ce23b77aa9e519",
-        "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-        "title_zh": "Ash：专为边缘构建的领先物理 AI 模型",
-        "title_en": "Ash: a leading Physical AI model built for the edge",
-        "title_original": "Ash: a leading Physical AI model built for the edge",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
-      }
-    },
-    {
-      "story_id": "story_8a6a6f3c1aee",
-      "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "primary_url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-          "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-          "title_zh": "扩大加州公务员的人工智能使用范围",
-          "title_en": "Expanding AI access for California’s public servants",
-          "title_original": "Expanding AI access for California’s public servants",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-          "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-          "title_zh": "扩大加州公务员的人工智能使用范围",
-          "title_en": "Expanding AI access for California’s public servants",
-          "title_original": "Expanding AI access for California’s public servants",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8127,
-      "importance": 0.8127,
-      "importance_score": 0.8127,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7816,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T16:00:00Z",
-      "latest_at": "2026-12-04T16:00:00Z",
-      "primary_item": {
-        "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-        "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-        "title_zh": "扩大加州公务员的人工智能使用范围",
-        "title_en": "Expanding AI access for California’s public servants",
-        "title_original": "Expanding AI access for California’s public servants",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -297,15 +214,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.823,
-      "importance": 0.823,
-      "importance_score": 0.823,
+      "score": 0.8047,
+      "importance": 0.8047,
+      "importance_score": 0.8047,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8389,
+        "recency": 0.7375,
         "story_heat": 0.0
       },
       "category": "official",
@@ -332,7 +249,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -380,15 +297,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8202,
-      "importance": 0.8202,
-      "importance_score": 0.8202,
+      "score": 0.8013,
+      "importance": 0.8013,
+      "importance_score": 0.8013,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8677,
+        "recency": 0.7628,
         "story_heat": 0.0
       },
       "category": "official",
@@ -415,7 +332,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -463,15 +380,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8197,
-      "importance": 0.8197,
-      "importance_score": 0.8197,
+      "score": 0.8008,
+      "importance": 0.8008,
+      "importance_score": 0.8008,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8648,
+        "recency": 0.7602,
         "story_heat": 0.0
       },
       "category": "official",
@@ -498,7 +415,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -546,15 +463,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8091,
-      "importance": 0.8091,
-      "importance_score": 0.8091,
+      "score": 0.7915,
+      "importance": 0.7915,
+      "importance_score": 0.7915,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8058,
+        "recency": 0.7084,
         "story_heat": 0.0
       },
       "category": "official",
@@ -581,90 +498,227 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
-      "story_id": "story_d04ff5aabf1c",
-      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_e843e1f5ea10",
+      "title": "Claude拒绝透露Dario Amodei妻子的信息",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "primary_url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "source": "www.reddit.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-          "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息",
+          "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
+          "title_en": null,
+          "title_original": "Claude拒绝透露Dario Amodei妻子的信息",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z"
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "www.reddit.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T16:45:57.438000Z"
+        },
+        {
+          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
+          "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
+          "title_en": "Claude refuses to share information on Dario Amodei's wife",
+          "title_original": "Claude refuses to share information on Dario Amodei's wife",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:04:26Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "GitHub Changelog"
+        "Hacker News",
+        "www.reddit.com"
       ],
       "items": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-          "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息",
+          "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
+          "title_en": null,
+          "title_original": "Claude拒绝透露Dario Amodei妻子的信息",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z"
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "www.reddit.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T16:45:57.438000Z"
+        },
+        {
+          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
+          "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
+          "title_en": "Claude refuses to share information on Dario Amodei's wife",
+          "title_original": "Claude refuses to share information on Dario Amodei's wife",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:04:26Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7929,
-      "importance": 0.7929,
-      "importance_score": 0.7929,
-      "importance_label": "官方更新",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5427,
+      "importance": 0.5427,
+      "importance_score": 0.5427,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7163,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9826,
+        "story_heat": 0.25
       },
-      "category": "official",
+      "category": "watch",
       "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T09:57:29Z",
-      "latest_at": "2026-12-04T09:57:29Z",
+      "earliest_at": "2026-12-05T14:04:26Z",
+      "latest_at": "2026-12-05T16:45:57.438000Z",
       "primary_item": {
-        "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-        "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-        "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+        "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+        "title": "Claude拒绝透露Dario Amodei妻子的信息",
+        "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
+        "title_en": null,
+        "title_original": "Claude拒绝透露Dario Amodei妻子的信息",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+        "source": "www.reddit.com",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
+      }
+    },
+    {
+      "story_id": "story_789c5380717c",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "primary_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "2d29ec593df831595dabe22e8ac560dac6eff10a",
+          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_zh": null,
+          "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_original": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T15:34:07Z"
+        },
+        {
+          "id": "c968c3efd5aa460874099e067294d69b52451600",
+          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_zh": null,
+          "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_original": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50774533",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T15:34:07Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "2d29ec593df831595dabe22e8ac560dac6eff10a",
+          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_zh": null,
+          "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_original": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T15:34:07Z"
+        },
+        {
+          "id": "c968c3efd5aa460874099e067294d69b52451600",
+          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_zh": null,
+          "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_original": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50774533",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T15:34:07Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5396,
+      "importance": 0.5396,
+      "importance_score": 0.5396,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9657,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T15:34:07Z",
+      "latest_at": "2026-12-05T15:34:07Z",
+      "primary_item": {
+        "id": "2d29ec593df831595dabe22e8ac560dac6eff10a",
+        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "title_zh": null,
+        "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "title_original": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -770,15 +824,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5587,
-      "importance": 0.5587,
-      "importance_score": 0.5587,
+      "score": 0.5384,
+      "importance": 0.5384,
+      "importance_score": 0.5384,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9326,
+        "recency": 0.8198,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -803,175 +857,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
-      }
-    },
-    {
-      "story_id": "story_b34189e214f1",
-      "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "primary_url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "source": "www.theguardian.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "1e569ed9325356ea0408a4ed9f1d6051c4be6a87",
-          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "title_en": null,
-          "title_original": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T16:45:40.109000Z"
-        },
-        {
-          "id": "4afeb7bfb50c7a42786c8d8753e3826cc7e9b94e",
-          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-          "title_zh": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售",
-          "title_en": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-          "title_original": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
-          "source": "Slashdot",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T16:00:00Z"
-        },
-        {
-          "id": "cc938b5171c96ca0100dcd8a7348d7592cc61b04",
-          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "title_en": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "title_original": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T13:52:04Z"
-        },
-        {
-          "id": "341ce77d9d6c1fe2f80556e8fb00cbd9479a7bcc",
-          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "title_zh": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售",
-          "title_en": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "title_original": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50760716",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T13:52:04Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "Slashdot",
-        "hackernews",
-        "www.theguardian.com"
-      ],
-      "items": [
-        {
-          "id": "1e569ed9325356ea0408a4ed9f1d6051c4be6a87",
-          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "title_en": null,
-          "title_original": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T16:45:40.109000Z"
-        },
-        {
-          "id": "4afeb7bfb50c7a42786c8d8753e3826cc7e9b94e",
-          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-          "title_zh": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售",
-          "title_en": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-          "title_original": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
-          "source": "Slashdot",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T16:00:00Z"
-        },
-        {
-          "id": "cc938b5171c96ca0100dcd8a7348d7592cc61b04",
-          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "title_en": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "title_original": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T13:52:04Z"
-        },
-        {
-          "id": "341ce77d9d6c1fe2f80556e8fb00cbd9479a7bcc",
-          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "title_zh": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售",
-          "title_en": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "title_original": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50760716",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T13:52:04Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.558,
-      "importance": 0.558,
-      "importance_score": 0.558,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7903,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-04T13:52:04Z",
-      "latest_at": "2026-12-04T16:45:40.109000Z",
-      "primary_item": {
-        "id": "1e569ed9325356ea0408a4ed9f1d6051c4be6a87",
-        "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-        "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-        "title_en": null,
-        "title_original": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-        "source": "www.theguardian.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -997,7 +883,7 @@
           "published_at": "2026-12-05T03:41:34.468000Z"
         },
         {
-          "id": "82a9394c17a7824ed5a1dfd76a9f89db56e25899",
+          "id": "985a1e6ace756d1db9d5f40ba919ada4535e4fb8",
           "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "title_zh": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
           "title_en": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
@@ -1005,9 +891,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
           "published_at": "2026-12-04T22:01:24Z"
         },
         {
@@ -1027,7 +913,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "HN Algolia · AI 24h",
         "hackernews",
         "www.newscientist.com"
       ],
@@ -1047,7 +933,7 @@
           "published_at": "2026-12-05T03:41:34.468000Z"
         },
         {
-          "id": "82a9394c17a7824ed5a1dfd76a9f89db56e25899",
+          "id": "985a1e6ace756d1db9d5f40ba919ada4535e4fb8",
           "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "title_zh": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
           "title_en": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
@@ -1055,9 +941,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
           "published_at": "2026-12-04T22:01:24Z"
         },
         {
@@ -1077,15 +963,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5574,
-      "importance": 0.5574,
-      "importance_score": 0.5574,
+      "score": 0.5372,
+      "importance": 0.5372,
+      "importance_score": 0.5372,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9254,
+        "recency": 0.8135,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1110,7 +996,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
+      }
+    },
+    {
+      "story_id": "story_1a1543c27798",
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "1f9221e7c862a756b51e1df518a2a7c1a559e13c",
+          "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "title_zh": null,
+          "title_en": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "title_original": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "9283e4c530319d613331223da738e3ba7f747c4c",
+          "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "title_zh": null,
+          "title_en": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "title_original": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "1f9221e7c862a756b51e1df518a2a7c1a559e13c",
+          "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "title_zh": null,
+          "title_en": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "title_original": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "9283e4c530319d613331223da738e3ba7f747c4c",
+          "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "title_zh": null,
+          "title_en": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "title_original": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5348,
+      "importance": 0.5348,
+      "importance_score": 0.5348,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9389,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T13:36:57Z",
+      "latest_at": "2026-12-05T13:36:57Z",
+      "primary_item": {
+        "id": "1f9221e7c862a756b51e1df518a2a7c1a559e13c",
+        "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+        "title_zh": null,
+        "title_en": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+        "title_original": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://kidger.site/thoughts/just-know-stuff",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -1216,15 +1212,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5536,
-      "importance": 0.5536,
-      "importance_score": 0.5536,
+      "score": 0.5339,
+      "importance": 0.5339,
+      "importance_score": 0.5339,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9043,
+        "recency": 0.795,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1249,7 +1245,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -1355,15 +1351,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5393,
-      "importance": 0.5393,
-      "importance_score": 0.5393,
+      "score": 0.5213,
+      "importance": 0.5213,
+      "importance_score": 0.5213,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8249,
+        "recency": 0.7252,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1388,285 +1384,227 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
-      "story_id": "story_a2551dffc3e1",
-      "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-      "url": "https://an.dywa.ng/ecc.html",
-      "primary_url": "https://an.dywa.ng/ecc.html",
-      "source": "an.dywa.ng",
-      "source_name": "Buzzing",
+      "story_id": "story_680ab0ce1a85",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "primary_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "1abff0f71045a13102ffce40c3f4ab295fe1d460",
-          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-          "title_en": null,
-          "title_original": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "title_zh": null,
+          "title_en": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "title_original": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://an.dywa.ng/ecc.html",
-          "source": "an.dywa.ng",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T17:02:10.857000Z"
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:23:49Z"
         },
         {
-          "id": "f5656990957888577065531795fe5e913359f9c6",
-          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-          "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "title_original": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "id": "35234ac394b2c9db7671b6e52dd1aa56f7b8487d",
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "title_zh": null,
+          "title_en": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "title_original": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://an.dywa.ng/ecc.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T16:00:11Z"
-        },
-        {
-          "id": "52c376d2296f956d6e3aa13da98c176c4692e9cc",
-          "title": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？",
-          "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "title_original": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50762585",
+          "url": "https://news.ycombinator.com/item?id=50773867",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-04T16:00:11Z"
+          "published_at": "2026-12-05T14:23:49Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "an.dywa.ng",
+        "Hacker News",
         "hackernews"
       ],
       "items": [
         {
-          "id": "1abff0f71045a13102ffce40c3f4ab295fe1d460",
-          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-          "title_en": null,
-          "title_original": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "title_zh": null,
+          "title_en": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "title_original": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://an.dywa.ng/ecc.html",
-          "source": "an.dywa.ng",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T17:02:10.857000Z"
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:23:49Z"
         },
         {
-          "id": "f5656990957888577065531795fe5e913359f9c6",
-          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-          "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "title_original": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "id": "35234ac394b2c9db7671b6e52dd1aa56f7b8487d",
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "title_zh": null,
+          "title_en": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "title_original": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://an.dywa.ng/ecc.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T16:00:11Z"
-        },
-        {
-          "id": "52c376d2296f956d6e3aa13da98c176c4692e9cc",
-          "title": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？",
-          "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "title_original": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50762585",
+          "url": "https://news.ycombinator.com/item?id=50773867",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-04T16:00:11Z"
+          "published_at": "2026-12-05T14:23:49Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5336,
-      "importance": 0.5336,
-      "importance_score": 0.5336,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5367,
+      "importance": 0.5367,
+      "importance_score": 0.5367,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7934,
-        "story_heat": 0.5
+        "recency": 0.9495,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T16:00:11Z",
-      "latest_at": "2026-12-04T17:02:10.857000Z",
+      "earliest_at": "2026-12-05T14:23:49Z",
+      "latest_at": "2026-12-05T14:23:49Z",
       "primary_item": {
-        "id": "1abff0f71045a13102ffce40c3f4ab295fe1d460",
-        "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-        "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-        "title_en": null,
-        "title_original": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+        "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "title_zh": null,
+        "title_en": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "title_original": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://an.dywa.ng/ecc.html",
-        "source": "an.dywa.ng",
-        "source_name": "Buzzing"
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
-      "story_id": "story_5f03e2862dd4",
-      "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-      "primary_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-      "source": "www.reddit.com",
-      "source_name": "Buzzing",
+      "story_id": "story_6cf921f51625",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "primary_url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "f47b16f6a9d791c5377bf548a9f06e14c040272c",
-          "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
-          "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
-          "title_en": null,
-          "title_original": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "id": "c05b44151b37ea1230feb5926d2ae70f32152a88",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "title_zh": null,
+          "title_en": "OpenAI mcpfs: MCP Filesystem Tools",
+          "title_original": "OpenAI mcpfs: MCP Filesystem Tools",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-          "source": "www.reddit.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T14:37:40.361000Z"
-        },
-        {
-          "id": "81db134564bdd839f59e36917235649d99adec0c",
-          "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元） / Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
-          "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "title_original": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+          "url": "https://github.com/openai/mcpfs",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-04T13:35:38Z"
+          "published_at": "2026-12-05T13:06:08Z"
         },
         {
-          "id": "80ac9d4679b2a333d19eb6fb5a446f491f8710e8",
-          "title": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单） / Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "title_zh": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单）",
-          "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "title_original": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "id": "1ee398482516fc0e5cd7018b09397bb134554ee8",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "title_zh": null,
+          "title_en": "OpenAI mcpfs: MCP Filesystem Tools",
+          "title_original": "OpenAI mcpfs: MCP Filesystem Tools",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50760520",
+          "url": "https://news.ycombinator.com/item?id=50773105",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-04T13:35:38Z"
+          "published_at": "2026-12-05T13:06:08Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热",
-        "hackernews",
-        "www.reddit.com"
+        "hackernews"
       ],
       "items": [
         {
-          "id": "f47b16f6a9d791c5377bf548a9f06e14c040272c",
-          "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
-          "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
-          "title_en": null,
-          "title_original": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "id": "c05b44151b37ea1230feb5926d2ae70f32152a88",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "title_zh": null,
+          "title_en": "OpenAI mcpfs: MCP Filesystem Tools",
+          "title_original": "OpenAI mcpfs: MCP Filesystem Tools",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-          "source": "www.reddit.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T14:37:40.361000Z"
-        },
-        {
-          "id": "81db134564bdd839f59e36917235649d99adec0c",
-          "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元） / Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
-          "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "title_original": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+          "url": "https://github.com/openai/mcpfs",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-04T13:35:38Z"
+          "published_at": "2026-12-05T13:06:08Z"
         },
         {
-          "id": "80ac9d4679b2a333d19eb6fb5a446f491f8710e8",
-          "title": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单） / Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "title_zh": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单）",
-          "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "title_original": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "id": "1ee398482516fc0e5cd7018b09397bb134554ee8",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "title_zh": null,
+          "title_en": "OpenAI mcpfs: MCP Filesystem Tools",
+          "title_original": "OpenAI mcpfs: MCP Filesystem Tools",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50760520",
+          "url": "https://news.ycombinator.com/item?id=50773105",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-04T13:35:38Z"
+          "published_at": "2026-12-05T13:06:08Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5287,
-      "importance": 0.5287,
-      "importance_score": 0.5287,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5336,
+      "importance": 0.5336,
+      "importance_score": 0.5336,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7663,
-        "story_heat": 0.5
+        "recency": 0.932,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T13:35:38Z",
-      "latest_at": "2026-12-04T14:37:40.361000Z",
+      "earliest_at": "2026-12-05T13:06:08Z",
+      "latest_at": "2026-12-05T13:06:08Z",
       "primary_item": {
-        "id": "f47b16f6a9d791c5377bf548a9f06e14c040272c",
-        "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
-        "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
-        "title_en": null,
-        "title_original": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+        "id": "c05b44151b37ea1230feb5926d2ae70f32152a88",
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "title_zh": null,
+        "title_en": "OpenAI mcpfs: MCP Filesystem Tools",
+        "title_original": "OpenAI mcpfs: MCP Filesystem Tools",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-        "source": "www.reddit.com",
-        "source_name": "Buzzing"
+        "url": "https://github.com/openai/mcpfs",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -1692,7 +1630,7 @@
           "published_at": "2026-12-04T23:09:58.795000Z"
         },
         {
-          "id": "f39fb6d0855343d48d1de18bc31ba17587753f6f",
+          "id": "4eb2adbf57e8fbb68417259ff12c34bf06e7e595",
           "title": "衡量模型能力以把握前沿发展节奏 / Measuring model capabilities for pacing the frontier",
           "title_zh": "衡量模型能力以把握前沿发展节奏",
           "title_en": "Measuring model capabilities for pacing the frontier",
@@ -1700,15 +1638,15 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-04T19:32:35Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "www.anthropic.com"
       ],
       "items": [
@@ -1727,7 +1665,7 @@
           "published_at": "2026-12-04T23:09:58.795000Z"
         },
         {
-          "id": "f39fb6d0855343d48d1de18bc31ba17587753f6f",
+          "id": "4eb2adbf57e8fbb68417259ff12c34bf06e7e595",
           "title": "衡量模型能力以把握前沿发展节奏 / Measuring model capabilities for pacing the frontier",
           "title_zh": "衡量模型能力以把握前沿发展节奏",
           "title_en": "Measuring model capabilities for pacing the frontier",
@@ -1735,23 +1673,23 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-04T19:32:35Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5218,
-      "importance": 0.5218,
-      "importance_score": 0.5218,
+      "score": 0.503,
+      "importance": 0.503,
+      "importance_score": 0.503,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8669,
+        "recency": 0.7621,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1776,7 +1714,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -1802,7 +1740,7 @@
           "published_at": "2026-12-05T01:17:31.061000Z"
         },
         {
-          "id": "ea493c4c1be286e8e29f5635d4cc2b15d5c465ab",
+          "id": "b0a45854af9f043e20f63079540021275bfebb27",
           "title": "由 LLM 用汇编语言编写的 C64 3D 第一人称游戏 / C64 3D first person game written in assembly by an LLM",
           "title_zh": "由 LLM 用汇编语言编写的 C64 3D 第一人称游戏",
           "title_en": "C64 3D first person game written in assembly by an LLM",
@@ -1810,9 +1748,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/needlestack/lest-c64",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-04T19:33:25Z"
         },
         {
@@ -1832,7 +1770,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "github.com",
         "hackernews"
       ],
@@ -1852,7 +1790,7 @@
           "published_at": "2026-12-05T01:17:31.061000Z"
         },
         {
-          "id": "ea493c4c1be286e8e29f5635d4cc2b15d5c465ab",
+          "id": "b0a45854af9f043e20f63079540021275bfebb27",
           "title": "由 LLM 用汇编语言编写的 C64 3D 第一人称游戏 / C64 3D first person game written in assembly by an LLM",
           "title_zh": "由 LLM 用汇编语言编写的 C64 3D 第一人称游戏",
           "title_en": "C64 3D first person game written in assembly by an LLM",
@@ -1860,9 +1798,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/needlestack/lest-c64",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-04T19:33:25Z"
         },
         {
@@ -1882,15 +1820,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5517,
-      "importance": 0.5517,
-      "importance_score": 0.5517,
+      "score": 0.5322,
+      "importance": 0.5322,
+      "importance_score": 0.5322,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8939,
+        "recency": 0.7858,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1915,7 +1853,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
+      }
+    },
+    {
+      "story_id": "story_5ba44b193437",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "url": "https://github.com/jiaminres/drop-the-ffn",
+      "primary_url": "https://github.com/jiaminres/drop-the-ffn",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "2f77d994937ec82ece1b2e1430043b7e8ea1b421",
+          "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "title_zh": null,
+          "title_en": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "title_original": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jiaminres/drop-the-ffn",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T12:25:26Z"
+        },
+        {
+          "id": "ac1b2bb41193b0e5c889bdbabe79a80be6c2d2d1",
+          "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "title_zh": null,
+          "title_en": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "title_original": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50772813",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T12:25:26Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "2f77d994937ec82ece1b2e1430043b7e8ea1b421",
+          "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "title_zh": null,
+          "title_en": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "title_original": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jiaminres/drop-the-ffn",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T12:25:26Z"
+        },
+        {
+          "id": "ac1b2bb41193b0e5c889bdbabe79a80be6c2d2d1",
+          "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "title_zh": null,
+          "title_en": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "title_original": "Drop the FFN – A Column Attention Transformer for TinyStories",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50772813",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T12:25:26Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5319,
+      "importance": 0.5319,
+      "importance_score": 0.5319,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9229,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T12:25:26Z",
+      "latest_at": "2026-12-05T12:25:26Z",
+      "primary_item": {
+        "id": "2f77d994937ec82ece1b2e1430043b7e8ea1b421",
+        "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+        "title_zh": null,
+        "title_en": "Drop the FFN – A Column Attention Transformer for TinyStories",
+        "title_original": "Drop the FFN – A Column Attention Transformer for TinyStories",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/jiaminres/drop-the-ffn",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     },
     {
@@ -1923,11 +1971,11 @@
       "title": "Show HN：通过 WebGPU 在浏览器中运行的 AI 工具，无需上传 / Show HN: AI tools that run in browser via WebGPU with no uploads",
       "url": "https://offlaneai.com",
       "primary_url": "https://offlaneai.com",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "174125f70263e11d7a02fb9b27afe25eb539da16",
+          "id": "781c3fa4e3f327b2d598568676305a99edd41c0f",
           "title": "Show HN：通过 WebGPU 在浏览器中运行的 AI 工具，无需上传 / Show HN: AI tools that run in browser via WebGPU with no uploads",
           "title_zh": "Show HN：通过 WebGPU 在浏览器中运行的 AI 工具，无需上传",
           "title_en": "Show HN: AI tools that run in browser via WebGPU with no uploads",
@@ -1935,9 +1983,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://offlaneai.com",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-04T20:58:12Z"
         },
         {
@@ -1957,12 +2005,12 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews"
       ],
       "items": [
         {
-          "id": "174125f70263e11d7a02fb9b27afe25eb539da16",
+          "id": "781c3fa4e3f327b2d598568676305a99edd41c0f",
           "title": "Show HN：通过 WebGPU 在浏览器中运行的 AI 工具，无需上传 / Show HN: AI tools that run in browser via WebGPU with no uploads",
           "title_zh": "Show HN：通过 WebGPU 在浏览器中运行的 AI 工具，无需上传",
           "title_en": "Show HN: AI tools that run in browser via WebGPU with no uploads",
@@ -1970,9 +2018,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://offlaneai.com",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-04T20:58:12Z"
         },
         {
@@ -1992,15 +2040,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.517,
-      "importance": 0.517,
-      "importance_score": 0.517,
+      "score": 0.4987,
+      "importance": 0.4987,
+      "importance_score": 0.4987,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8398,
+        "recency": 0.7383,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2010,7 +2058,7 @@
       "earliest_at": "2026-12-04T20:58:12Z",
       "latest_at": "2026-12-04T20:58:12Z",
       "primary_item": {
-        "id": "174125f70263e11d7a02fb9b27afe25eb539da16",
+        "id": "781c3fa4e3f327b2d598568676305a99edd41c0f",
         "title": "Show HN：通过 WebGPU 在浏览器中运行的 AI 工具，无需上传 / Show HN: AI tools that run in browser via WebGPU with no uploads",
         "title_zh": "Show HN：通过 WebGPU 在浏览器中运行的 AI 工具，无需上传",
         "title_en": "Show HN: AI tools that run in browser via WebGPU with no uploads",
@@ -2018,14 +2066,14 @@
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://offlaneai.com",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T09:07:25.472236Z"
+        "scored_at": "2026-12-05T18:18:01.189511Z"
       }
     }
   ]
