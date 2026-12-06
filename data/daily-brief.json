@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T00:04:08.703666Z",
+  "generated_at": "2026-12-06T07:32:12.789396Z",
   "window_hours": 24,
-  "total_items": 14,
+  "total_items": 19,
   "items": [
     {
       "story_id": "story_744a5f079271",
@@ -48,15 +48,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8248,
-      "importance": 0.8248,
-      "importance_score": 0.8248,
+      "score": 0.81,
+      "importance": 0.81,
+      "importance_score": 0.81,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8044,
+        "recency": 0.7222,
         "story_heat": 0.0
       },
       "category": "official",
@@ -83,7 +83,285 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
+      }
+    },
+    {
+      "story_id": "story_b525febc9671",
+      "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "primary_url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "oleksgorpynich.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": null,
+          "title_original": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "oleksgorpynich.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T05:01:57.049000Z"
+        },
+        {
+          "id": "fb0ea40364d8867ba3b13865b129ac581f208a2d",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T23:13:03Z"
+        },
+        {
+          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
+          "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给了Claude一架 100 美元的无人机和一些说明",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50778976",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T23:13:03Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "oleksgorpynich.com"
+      ],
+      "items": [
+        {
+          "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": null,
+          "title_original": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "oleksgorpynich.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T05:01:57.049000Z"
+        },
+        {
+          "id": "fb0ea40364d8867ba3b13865b129ac581f208a2d",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T23:13:03Z"
+        },
+        {
+          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
+          "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给了Claude一架 100 美元的无人机和一些说明",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50778976",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T23:13:03Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5644,
+      "importance": 0.5644,
+      "importance_score": 0.5644,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9645,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T23:13:03Z",
+      "latest_at": "2026-12-06T05:01:57.049000Z",
+      "primary_item": {
+        "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+        "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+        "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+        "title_en": null,
+        "title_original": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "source": "oleksgorpynich.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T07:36:02.050200Z"
+      }
+    },
+    {
+      "story_id": "story_26d9309e4881",
+      "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
+      "source": "kidger.site",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "title_zh": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "title_en": null,
+          "title_original": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "kidger.site",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:21:33.172000Z"
+        },
+        {
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "title_zh": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "title_original": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "title_zh": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023）",
+          "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "title_original": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "kidger.site"
+      ],
+      "items": [
+        {
+          "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "title_zh": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "title_en": null,
+          "title_original": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "kidger.site",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:21:33.172000Z"
+        },
+        {
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "title_zh": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "title_original": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
+          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "title_zh": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023）",
+          "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "title_original": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5578,
+      "importance": 0.5578,
+      "importance_score": 0.5578,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.928,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T13:36:57Z",
+      "latest_at": "2026-12-06T02:21:33.172000Z",
+      "primary_item": {
+        "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
+        "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+        "title_zh": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+        "title_en": null,
+        "title_original": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://kidger.site/thoughts/just-know-stuff",
+        "source": "kidger.site",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
@@ -109,7 +387,7 @@
           "published_at": "2026-12-05T23:57:34.608000Z"
         },
         {
-          "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+          "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
           "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
           "title_zh": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能",
           "title_en": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
@@ -117,9 +395,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T14:23:49Z"
         },
         {
@@ -139,7 +417,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "journals.sagepub.com"
       ],
@@ -159,7 +437,7 @@
           "published_at": "2026-12-05T23:57:34.608000Z"
         },
         {
-          "id": "50f1597c99f35a92f5add14e23663ec276aa94e0",
+          "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
           "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
           "title_zh": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能",
           "title_en": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
@@ -167,9 +445,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T14:23:49Z"
         },
         {
@@ -189,15 +467,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5705,
-      "importance": 0.5705,
-      "importance_score": 0.5705,
+      "score": 0.5521,
+      "importance": 0.5521,
+      "importance_score": 0.5521,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9984,
+        "recency": 0.8964,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -222,7 +500,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
@@ -328,15 +606,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5691,
-      "importance": 0.5691,
-      "importance_score": 0.5691,
+      "score": 0.5509,
+      "importance": 0.5509,
+      "importance_score": 0.5509,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9908,
+        "recency": 0.8895,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -361,7 +639,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
@@ -467,15 +745,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5651,
-      "importance": 0.5651,
-      "importance_score": 0.5651,
+      "score": 0.5472,
+      "importance": 0.5472,
+      "importance_score": 0.5472,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9681,
+        "recency": 0.8692,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -500,7 +778,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
@@ -606,15 +884,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5644,
-      "importance": 0.5644,
-      "importance_score": 0.5644,
+      "score": 0.5466,
+      "importance": 0.5466,
+      "importance_score": 0.5466,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9644,
+        "recency": 0.8658,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -639,7 +917,227 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
+      }
+    },
+    {
+      "story_id": "story_bd2d1926f85b",
+      "title": "MAI Transcribe 2.5：语音识别的新前沿",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "primary_url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "source": "microsoft.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "32b4a664410020525ecd4eb2e8c739d0297514b3",
+          "title": "MAI Transcribe 2.5：语音识别的新前沿",
+          "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
+          "title_en": null,
+          "title_original": "MAI Transcribe 2.5：语音识别的新前沿",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+          "source": "microsoft.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T06:21:43.764000Z"
+        },
+        {
+          "id": "061f9ed3f1914345850347d434b0dc080fdea4d9",
+          "title": "MAI Transcribe 2.5：语音识别的新前沿 / MAI Transcribe 2.5: The new frontier of speech recognition",
+          "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
+          "title_en": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "title_original": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T04:03:56Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "microsoft.ai"
+      ],
+      "items": [
+        {
+          "id": "32b4a664410020525ecd4eb2e8c739d0297514b3",
+          "title": "MAI Transcribe 2.5：语音识别的新前沿",
+          "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
+          "title_en": null,
+          "title_original": "MAI Transcribe 2.5：语音识别的新前沿",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+          "source": "microsoft.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T06:21:43.764000Z"
+        },
+        {
+          "id": "061f9ed3f1914345850347d434b0dc080fdea4d9",
+          "title": "MAI Transcribe 2.5：语音识别的新前沿 / MAI Transcribe 2.5: The new frontier of speech recognition",
+          "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
+          "title_en": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "title_original": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T04:03:56Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5428,
+      "importance": 0.5428,
+      "importance_score": 0.5428,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9832,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T04:03:56Z",
+      "latest_at": "2026-12-06T06:21:43.764000Z",
+      "primary_item": {
+        "id": "32b4a664410020525ecd4eb2e8c739d0297514b3",
+        "title": "MAI Transcribe 2.5：语音识别的新前沿",
+        "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
+        "title_en": null,
+        "title_original": "MAI Transcribe 2.5：语音识别的新前沿",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+        "source": "microsoft.ai",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T07:36:02.050200Z"
+      }
+    },
+    {
+      "story_id": "story_b6e7bba2229a",
+      "title": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM） / Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+      "url": "https://github.com/csa7mdm/a2a-gateway",
+      "primary_url": "https://github.com/csa7mdm/a2a-gateway",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "6d6f51499a0a824c3b4559d0a3b2d6ba8ac2ef36",
+          "title": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM） / Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "title_zh": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM）",
+          "title_en": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "title_original": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/csa7mdm/a2a-gateway",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T05:17:00Z"
+        },
+        {
+          "id": "bec322a13de5604403dd7bb402669556757ad9c1",
+          "title": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM） / Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "title_zh": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM）",
+          "title_en": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "title_original": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50781207",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T05:17:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "6d6f51499a0a824c3b4559d0a3b2d6ba8ac2ef36",
+          "title": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM） / Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "title_zh": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM）",
+          "title_en": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "title_original": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/csa7mdm/a2a-gateway",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T05:17:00Z"
+        },
+        {
+          "id": "bec322a13de5604403dd7bb402669556757ad9c1",
+          "title": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM） / Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "title_zh": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM）",
+          "title_en": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "title_original": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50781207",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T05:17:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.54,
+      "importance": 0.54,
+      "importance_score": 0.54,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.968,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T05:17:00Z",
+      "latest_at": "2026-12-06T05:17:00Z",
+      "primary_item": {
+        "id": "6d6f51499a0a824c3b4559d0a3b2d6ba8ac2ef36",
+        "title": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM） / Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+        "title_zh": "显示 HN：A2a-gateway – Rust A2A v1.0 和 MCP 2.0 网关（973 RPS，13.5 MB RAM）",
+        "title_en": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+        "title_original": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/csa7mdm/a2a-gateway",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
@@ -665,7 +1163,7 @@
           "published_at": "2026-12-05T18:21:43.224000Z"
         },
         {
-          "id": "4f521bdf305a8ecb46ca487766328dfde92ab20e",
+          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
           "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
           "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -673,9 +1171,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T17:22:31Z"
         },
         {
@@ -695,7 +1193,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.anthropic.com"
       ],
@@ -715,7 +1213,7 @@
           "published_at": "2026-12-05T18:21:43.224000Z"
         },
         {
-          "id": "4f521bdf305a8ecb46ca487766328dfde92ab20e",
+          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
           "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
           "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -723,9 +1221,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T17:22:31Z"
         },
         {
@@ -745,15 +1243,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5566,
-      "importance": 0.5566,
-      "importance_score": 0.5566,
+      "score": 0.5396,
+      "importance": 0.5396,
+      "importance_score": 0.5396,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9209,
+        "recency": 0.8268,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -778,117 +1276,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
-      "story_id": "story_3436b2342061",
-      "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-      "url": "https://d20bench.com",
-      "primary_url": "https://d20bench.com",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "story_id": "story_8e2b9460e3b1",
+      "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "primary_url": "https://ghollbeck.github.io/claude-coke-blog",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "7ba4eee5a0a318f6d3cbbd1d80a5e9a6f6402be3",
-          "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-          "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
-          "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-          "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://d20bench.com",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-05T21:38:56Z"
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:27Z"
         },
         {
-          "id": "297e07608f176f7671376597c5879f06cc4da390",
-          "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-          "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
-          "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-          "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50778122",
+          "url": "https://news.ycombinator.com/item?id=50779417",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-05T21:38:56Z"
+          "published_at": "2026-12-06T00:06:27Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews"
       ],
       "items": [
         {
-          "id": "7ba4eee5a0a318f6d3cbbd1d80a5e9a6f6402be3",
-          "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-          "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
-          "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-          "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://d20bench.com",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-05T21:38:56Z"
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:27Z"
         },
         {
-          "id": "297e07608f176f7671376597c5879f06cc4da390",
-          "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-          "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
-          "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-          "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50778122",
+          "url": "https://news.ycombinator.com/item?id=50779417",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-05T21:38:56Z"
+          "published_at": "2026-12-06T00:06:27Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5396,
-      "importance": 0.5396,
-      "importance_score": 0.5396,
+      "score": 0.5275,
+      "importance": 0.5275,
+      "importance_score": 0.5275,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9657,
+        "recency": 0.8983,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T21:38:56Z",
-      "latest_at": "2026-12-05T21:38:56Z",
+      "earliest_at": "2026-12-06T00:06:27Z",
+      "latest_at": "2026-12-06T00:06:27Z",
       "primary_item": {
-        "id": "7ba4eee5a0a318f6d3cbbd1d80a5e9a6f6402be3",
-        "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-        "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
-        "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-        "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+        "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
+        "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+        "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://d20bench.com",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
+        "url": "https://ghollbeck.github.io/claude-coke-blog",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
@@ -914,7 +1412,7 @@
           "published_at": "2026-12-05T18:21:43.220000Z"
         },
         {
-          "id": "413c32ce2d286254bd18ad60bc65c20f0bffced2",
+          "id": "78a7d259d0395ec8ece4d7dc6f373b6c30cdf7e6",
           "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
           "title_zh": "Mistral Vibe：面向庞大代码库的编程智能体",
           "title_en": "Mistral Vibe: The coding agent for chonky codebases",
@@ -922,15 +1420,15 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://mistral.ai/products/vibe",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T15:38:36Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "mistral.ai"
       ],
       "items": [
@@ -949,7 +1447,7 @@
           "published_at": "2026-12-05T18:21:43.220000Z"
         },
         {
-          "id": "413c32ce2d286254bd18ad60bc65c20f0bffced2",
+          "id": "78a7d259d0395ec8ece4d7dc6f373b6c30cdf7e6",
           "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
           "title_zh": "Mistral Vibe：面向庞大代码库的编程智能体",
           "title_en": "Mistral Vibe: The coding agent for chonky codebases",
@@ -957,23 +1455,23 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://mistral.ai/products/vibe",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T15:38:36Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5316,
-      "importance": 0.5316,
-      "importance_score": 0.5316,
+      "score": 0.5146,
+      "importance": 0.5146,
+      "importance_score": 0.5146,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9209,
+        "recency": 0.8268,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -998,7 +1496,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
@@ -1024,7 +1522,7 @@
           "published_at": "2026-12-05T16:45:57.438000Z"
         },
         {
-          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "id": "7619dc539de34eae70f591e68e54d09b11e02f32",
           "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
           "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
           "title_en": "Claude refuses to share information on Dario Amodei's wife",
@@ -1032,15 +1530,15 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T14:04:26Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "www.reddit.com"
       ],
       "items": [
@@ -1059,7 +1557,7 @@
           "published_at": "2026-12-05T16:45:57.438000Z"
         },
         {
-          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "id": "7619dc539de34eae70f591e68e54d09b11e02f32",
           "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
           "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
           "title_en": "Claude refuses to share information on Dario Amodei's wife",
@@ -1067,23 +1565,23 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T14:04:26Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5278,
-      "importance": 0.5278,
-      "importance_score": 0.5278,
+      "score": 0.5112,
+      "importance": 0.5112,
+      "importance_score": 0.5112,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8999,
+        "recency": 0.8079,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1108,432 +1606,44 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
-      "story_id": "story_563f6cfc3756",
-      "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-      "url": "https://echo.ls/dots-cwc",
-      "primary_url": "https://echo.ls/dots-cwc",
-      "source": "echo.ls",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
-          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-          "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-          "title_en": null,
-          "title_original": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://echo.ls/dots-cwc",
-          "source": "echo.ls",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T02:05:36.752000Z"
-        },
-        {
-          "id": "0254f9e5f8442253515f5a45622b9dd31012a1cd",
-          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
-          "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-          "title_en": "My OpenAI Dot made a discovery without me asking",
-          "title_original": "My OpenAI Dot made a discovery without me asking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://echo.ls/dots-cwc",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T00:32:42Z"
-        },
-        {
-          "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
-          "title": "无需我询问，我的 OpenAI Dot 就有了发现 / My OpenAI Dot made a discovery without me asking",
-          "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现",
-          "title_en": "My OpenAI Dot made a discovery without me asking",
-          "title_original": "My OpenAI Dot made a discovery without me asking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50768834",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T00:32:42Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "echo.ls",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
-          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-          "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-          "title_en": null,
-          "title_original": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://echo.ls/dots-cwc",
-          "source": "echo.ls",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T02:05:36.752000Z"
-        },
-        {
-          "id": "0254f9e5f8442253515f5a45622b9dd31012a1cd",
-          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
-          "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-          "title_en": "My OpenAI Dot made a discovery without me asking",
-          "title_original": "My OpenAI Dot made a discovery without me asking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://echo.ls/dots-cwc",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T00:32:42Z"
-        },
-        {
-          "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
-          "title": "无需我询问，我的 OpenAI Dot 就有了发现 / My OpenAI Dot made a discovery without me asking",
-          "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现",
-          "title_en": "My OpenAI Dot made a discovery without me asking",
-          "title_original": "My OpenAI Dot made a discovery without me asking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50768834",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T00:32:42Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5219,
-      "importance": 0.5219,
-      "importance_score": 0.5219,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7281,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T00:32:42Z",
-      "latest_at": "2026-12-05T02:05:36.752000Z",
-      "primary_item": {
-        "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
-        "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-        "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-        "title_en": null,
-        "title_original": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://echo.ls/dots-cwc",
-        "source": "echo.ls",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
-      }
-    },
-    {
-      "story_id": "story_26d9309e4881",
-      "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff",
-      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "title_zh": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023）",
-          "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "title_original": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kidger.site/thoughts/just-know-stuff",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T13:36:57Z"
-        },
-        {
-          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "title_zh": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023）",
-          "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "title_original": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50773386",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T13:36:57Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "title_zh": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023）",
-          "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "title_original": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kidger.site/thoughts/just-know-stuff",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T13:36:57Z"
-        },
-        {
-          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "title_zh": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023）",
-          "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "title_original": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50773386",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T13:36:57Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5206,
-      "importance": 0.5206,
-      "importance_score": 0.5206,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8599,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T13:36:57Z",
-      "latest_at": "2026-12-05T13:36:57Z",
-      "primary_item": {
-        "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
-        "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-        "title_zh": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023）",
-        "title_en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-        "title_original": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://kidger.site/thoughts/just-know-stuff",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
-      }
-    },
-    {
-      "story_id": "story_66052d903785",
-      "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "primary_url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "89da2f0a9e350ba4c501a87b9f1796aa3dee1434",
-          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-          "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-          "title_en": null,
-          "title_original": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T04:13:38.110000Z"
-        },
-        {
-          "id": "101e924dcc416beb08209b6d0ddb2de0d4ee6d28",
-          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-          "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T01:56:13Z"
-        },
-        {
-          "id": "842046970891ff11c4b4a8bf29dea2f8f6ab44d0",
-          "title": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_zh": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
-          "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50769342",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T01:56:13Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "89da2f0a9e350ba4c501a87b9f1796aa3dee1434",
-          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-          "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-          "title_en": null,
-          "title_original": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T04:13:38.110000Z"
-        },
-        {
-          "id": "101e924dcc416beb08209b6d0ddb2de0d4ee6d28",
-          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-          "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T01:56:13Z"
-        },
-        {
-          "id": "842046970891ff11c4b4a8bf29dea2f8f6ab44d0",
-          "title": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_zh": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
-          "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50769342",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T01:56:13Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.526,
-      "importance": 0.526,
-      "importance_score": 0.526,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7509,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T01:56:13Z",
-      "latest_at": "2026-12-05T04:13:38.110000Z",
-      "primary_item": {
-        "id": "89da2f0a9e350ba4c501a87b9f1796aa3dee1434",
-        "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-        "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-        "title_en": null,
-        "title_original": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
-      }
-    },
-    {
-      "story_id": "story_789c5380717c",
-      "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
-      "primary_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "story_id": "story_5528bca37e48",
+      "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
+      "primary_url": "https://openexecutive.ai",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "2d29ec593df831595dabe22e8ac560dac6eff10a",
-          "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
-          "title_zh": "对加拿大政府的人工智能网络攻击使国防变得脆弱",
-          "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-          "title_original": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "id": "8de8c75c871fc8a22b328642769482b251834c22",
+          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+          "title_zh": "是时候用人工智能取代管理者了？",
+          "title_en": "Time to Replace the Managers with AI?",
+          "title_original": "Time to Replace the Managers with AI?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+          "url": "https://openexecutive.ai",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-05T15:34:07Z"
+          "published_at": "2026-12-06T03:58:28Z"
         },
         {
-          "id": "c968c3efd5aa460874099e067294d69b52451600",
-          "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
-          "title_zh": "对加拿大政府的人工智能网络攻击使国防变得脆弱",
-          "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-          "title_original": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "id": "cd333a8b63e9232d1f3a7f1c0013ab4eb74eacf0",
+          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+          "title_zh": "是时候用人工智能取代管理者了？",
+          "title_en": "Time to Replace the Managers with AI?",
+          "title_original": "Time to Replace the Managers with AI?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50774533",
+          "url": "https://news.ycombinator.com/item?id=50780803",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-05T15:34:07Z"
+          "published_at": "2026-12-06T03:58:28Z"
         }
       ],
       "source_count": 2,
@@ -1543,7 +1653,82 @@
       ],
       "items": [
         {
-          "id": "2d29ec593df831595dabe22e8ac560dac6eff10a",
+          "id": "8de8c75c871fc8a22b328642769482b251834c22",
+          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+          "title_zh": "是时候用人工智能取代管理者了？",
+          "title_en": "Time to Replace the Managers with AI?",
+          "title_original": "Time to Replace the Managers with AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openexecutive.ai",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T03:58:28Z"
+        },
+        {
+          "id": "cd333a8b63e9232d1f3a7f1c0013ab4eb74eacf0",
+          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+          "title_zh": "是时候用人工智能取代管理者了？",
+          "title_en": "Time to Replace the Managers with AI?",
+          "title_original": "Time to Replace the Managers with AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50780803",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T03:58:28Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5368,
+      "importance": 0.5368,
+      "importance_score": 0.5368,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9499,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T03:58:28Z",
+      "latest_at": "2026-12-06T03:58:28Z",
+      "primary_item": {
+        "id": "8de8c75c871fc8a22b328642769482b251834c22",
+        "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+        "title_zh": "是时候用人工智能取代管理者了？",
+        "title_en": "Time to Replace the Managers with AI?",
+        "title_original": "Time to Replace the Managers with AI?",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openexecutive.ai",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T07:36:02.050200Z"
+      }
+    },
+    {
+      "story_id": "story_789c5380717c",
+      "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "primary_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "c263f4d61357637b949bf8008ea6f60919787335",
           "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
           "title_zh": "对加拿大政府的人工智能网络攻击使国防变得脆弱",
           "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
@@ -1551,9 +1736,44 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T15:34:07Z"
+        },
+        {
+          "id": "c968c3efd5aa460874099e067294d69b52451600",
+          "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_zh": "对加拿大政府的人工智能网络攻击使国防变得脆弱",
+          "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_original": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50774533",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T15:34:07Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c263f4d61357637b949bf8008ea6f60919787335",
+          "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_zh": "对加拿大政府的人工智能网络攻击使国防变得脆弱",
+          "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "title_original": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-05T15:34:07Z"
         },
         {
@@ -1573,15 +1793,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.525,
-      "importance": 0.525,
-      "importance_score": 0.525,
+      "score": 0.5087,
+      "importance": 0.5087,
+      "importance_score": 0.5087,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8845,
+        "recency": 0.7941,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1591,7 +1811,7 @@
       "earliest_at": "2026-12-05T15:34:07Z",
       "latest_at": "2026-12-05T15:34:07Z",
       "primary_item": {
-        "id": "2d29ec593df831595dabe22e8ac560dac6eff10a",
+        "id": "c263f4d61357637b949bf8008ea6f60919787335",
         "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
         "title_zh": "对加拿大政府的人工智能网络攻击使国防变得脆弱",
         "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
@@ -1599,6 +1819,116 @@
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T07:36:02.050200Z"
+      }
+    },
+    {
+      "story_id": "story_ebd86271e444",
+      "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "primary_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T02:30:00Z"
+        },
+        {
+          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
+          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50780294",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T02:30:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T02:30:00Z"
+        },
+        {
+          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
+          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50780294",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T02:30:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5332,
+      "importance": 0.5332,
+      "importance_score": 0.5332,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9298,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T02:30:00Z",
+      "latest_at": "2026-12-06T02:30:00Z",
+      "primary_item": {
+        "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+        "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+        "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
         "source": "Hacker News",
         "source_name": "TechURLs"
       },
@@ -1606,7 +1936,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     },
     {
@@ -1683,15 +2013,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5179,
-      "importance": 0.5179,
-      "importance_score": 0.5179,
+      "score": 0.5024,
+      "importance": 0.5024,
+      "importance_score": 0.5024,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8452,
+        "recency": 0.7588,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1716,7 +2046,227 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T00:07:52.712684Z"
+        "scored_at": "2026-12-06T07:36:02.050200Z"
+      }
+    },
+    {
+      "story_id": "story_e128d77964f2",
+      "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "primary_url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "9106aad04da2dc8eec0599e87349413016889440",
+          "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
+          "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "title_original": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T22:28:18Z"
+        },
+        {
+          "id": "efee57d32863c8a0c1b41d8645ce1a7dc877f59b",
+          "title": "“我比你更了解”：评估无声指令覆盖 / “I know better than you”: Evaluating silent instruction overrides",
+          "title_zh": "“我比你更了解”：评估无声指令覆盖",
+          "title_en": "“I know better than you”: Evaluating silent instruction overrides",
+          "title_original": "“I know better than you”: Evaluating silent instruction overrides",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T22:28:18Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "9106aad04da2dc8eec0599e87349413016889440",
+          "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
+          "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "title_original": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T22:28:18Z"
+        },
+        {
+          "id": "efee57d32863c8a0c1b41d8645ce1a7dc877f59b",
+          "title": "“我比你更了解”：评估无声指令覆盖 / “I know better than you”: Evaluating silent instruction overrides",
+          "title_zh": "“我比你更了解”：评估无声指令覆盖",
+          "title_en": "“I know better than you”: Evaluating silent instruction overrides",
+          "title_original": "“I know better than you”: Evaluating silent instruction overrides",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T22:28:18Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5237,
+      "importance": 0.5237,
+      "importance_score": 0.5237,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8773,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T22:28:18Z",
+      "latest_at": "2026-12-05T22:28:18Z",
+      "primary_item": {
+        "id": "9106aad04da2dc8eec0599e87349413016889440",
+        "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+        "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
+        "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+        "title_original": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T07:36:02.050200Z"
+      }
+    },
+    {
+      "story_id": "story_3436b2342061",
+      "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com",
+      "primary_url": "https://d20bench.com",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "7ba4eee5a0a318f6d3cbbd1d80a5e9a6f6402be3",
+          "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
+          "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://d20bench.com",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T21:38:56Z"
+        },
+        {
+          "id": "297e07608f176f7671376597c5879f06cc4da390",
+          "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
+          "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50778122",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T21:38:56Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "7ba4eee5a0a318f6d3cbbd1d80a5e9a6f6402be3",
+          "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
+          "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://d20bench.com",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T21:38:56Z"
+        },
+        {
+          "id": "297e07608f176f7671376597c5879f06cc4da390",
+          "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
+          "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50778122",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T21:38:56Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5218,
+      "importance": 0.5218,
+      "importance_score": 0.5218,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8669,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T21:38:56Z",
+      "latest_at": "2026-12-05T21:38:56Z",
+      "primary_item": {
+        "id": "7ba4eee5a0a318f6d3cbbd1d80a5e9a6f6402be3",
+        "title": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准 / Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+        "title_zh": "显示 HN：D20 Bench – LLM作为 5E 游戏大师的代码分级基准",
+        "title_en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+        "title_original": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://d20bench.com",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T07:36:02.050200Z"
       }
     }
   ]
