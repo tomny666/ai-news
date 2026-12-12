@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:52:50.161586Z",
+  "generated_at": "2026-12-12T11:05:42.128317Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -77,15 +77,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8802,
-      "importance": 0.8802,
-      "importance_score": 0.8802,
+      "score": 0.8477,
+      "importance": 0.8477,
+      "importance_score": 0.8477,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9732,
+        "recency": 0.7926,
         "story_heat": 0.25
       },
       "category": "official",
@@ -113,147 +113,90 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
-      "story_id": "story_eefa9f54821b",
-      "title": "Codex CLI 0.176.1",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
+      "story_id": "story_626c961bc7d6",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
-          "title": "Codex CLI 0.176.1",
+          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+          "title": "GPT-6.3 Astra in GitHub Copilot",
           "title_zh": null,
-          "title_en": "Codex CLI 0.176.1",
-          "title_original": "Codex CLI 0.176.1",
+          "title_en": "GPT-6.3 Astra in GitHub Copilot",
+          "title_original": "GPT-6.3 Astra in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
-          "title": "Codex CLI 0.177.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.177.0",
-          "title_original": "Codex CLI 0.177.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
-          "title": "Codex CLI 0.177.1",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.177.1",
-          "title_original": "Codex CLI 0.177.1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
+          "published_at": "2026-12-12T00:36:06Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 1,
       "source_names": [
-        "OpenAI Codex Changelog"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
-          "title": "Codex CLI 0.176.1",
+          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+          "title": "GPT-6.3 Astra in GitHub Copilot",
           "title_zh": null,
-          "title_en": "Codex CLI 0.176.1",
-          "title_original": "Codex CLI 0.176.1",
+          "title_en": "GPT-6.3 Astra in GitHub Copilot",
+          "title_original": "GPT-6.3 Astra in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
-          "title": "Codex CLI 0.177.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.177.0",
-          "title_original": "Codex CLI 0.177.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
-          "title": "Codex CLI 0.177.1",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.177.1",
-          "title_original": "Codex CLI 0.177.1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
+          "published_at": "2026-12-12T00:36:06Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.8691,
-      "importance": 0.8691,
-      "importance_score": 0.8691,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8347,
+      "importance": 0.8347,
+      "importance_score": 0.8347,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7397,
-        "story_heat": 0.5
+        "ai_relevance": 0.95,
+        "recency": 0.8594,
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-11T00:00:00Z",
-      "latest_at": "2026-12-11T00:00:00Z",
+      "earliest_at": "2026-12-12T00:36:06Z",
+      "latest_at": "2026-12-12T00:36:06Z",
       "primary_item": {
-        "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
-        "title": "Codex CLI 0.176.1",
+        "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+        "title": "GPT-6.3 Astra in GitHub Copilot",
         "title_zh": null,
-        "title_en": "Codex CLI 0.176.1",
-        "title_original": "Codex CLI 0.176.1",
+        "title_en": "GPT-6.3 Astra in GitHub Copilot",
+        "title_original": "GPT-6.3 Astra in GitHub Copilot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
+        "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -301,15 +244,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8293,
-      "importance": 0.8293,
-      "importance_score": 0.8293,
+      "score": 0.7986,
+      "importance": 0.7986,
+      "importance_score": 0.7986,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9185,
+        "recency": 0.748,
         "story_heat": 0.0
       },
       "category": "official",
@@ -336,63 +279,63 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
-      "story_id": "story_e17dc7edc6cd",
-      "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "primary_url": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face Blog",
+      "story_id": "story_53456d036290",
+      "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
-          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
-          "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
+          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+          "title_zh": "GitHub Copilot 使用情况报告的改进",
+          "title_en": "Improvements to GitHub Copilot usage reporting",
+          "title_original": "Improvements to GitHub Copilot usage reporting",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/hf-s3ream",
-          "source": "Hugging Face Blog",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
+          "published_at": "2026-12-12T00:11:13Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
-          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
-          "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
+          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+          "title_zh": "GitHub Copilot 使用情况报告的改进",
+          "title_en": "Improvements to GitHub Copilot usage reporting",
+          "title_original": "Improvements to GitHub Copilot usage reporting",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/hf-s3ream",
-          "source": "Hugging Face Blog",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
+          "published_at": "2026-12-12T00:11:13Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8131,
-      "importance": 0.8131,
-      "importance_score": 0.8131,
+      "score": 0.8258,
+      "importance": 0.8258,
+      "importance_score": 0.8258,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7397,
+        "ai_relevance": 0.91,
+        "recency": 0.8543,
         "story_heat": 0.0
       },
       "category": "official",
@@ -401,274 +344,25 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-11T00:00:00Z",
-      "latest_at": "2026-12-11T00:00:00Z",
+      "earliest_at": "2026-12-12T00:11:13Z",
+      "latest_at": "2026-12-12T00:11:13Z",
       "primary_item": {
-        "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
-        "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-        "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
-        "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-        "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "id": "69fa178938e34606202a1cf72611229e5f5a6146",
+        "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+        "title_zh": "GitHub Copilot 使用情况报告的改进",
+        "title_en": "Improvements to GitHub Copilot usage reporting",
+        "title_original": "Improvements to GitHub Copilot usage reporting",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/hf-s3ream",
-        "source": "Hugging Face Blog",
+        "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
-      }
-    },
-    {
-      "story_id": "story_18247c4ad2f2",
-      "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-      "primary_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-          "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-          "title_zh": "2026年5月GitHub安全事件更新",
-          "title_en": "Update on the May 2026 GitHub security incident",
-          "title_original": "Update on the May 2026 GitHub security incident",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T22:01:44Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-          "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-          "title_zh": "2026年5月GitHub安全事件更新",
-          "title_en": "Update on the May 2026 GitHub security incident",
-          "title_original": "Update on the May 2026 GitHub security incident",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T22:01:44Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7934,
-      "importance": 0.7934,
-      "importance_score": 0.7934,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7189,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T22:01:44Z",
-      "latest_at": "2026-12-10T22:01:44Z",
-      "primary_item": {
-        "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-        "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-        "title_zh": "2026年5月GitHub安全事件更新",
-        "title_en": "Update on the May 2026 GitHub security incident",
-        "title_original": "Update on the May 2026 GitHub security incident",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
-      }
-    },
-    {
-      "story_id": "story_9e0e31045e44",
-      "title": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug / How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "primary_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "2f1cc88997e230b554d188462967d07be70d638a",
-          "title": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug / How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "title_zh": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug",
-          "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "title_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "2f1cc88997e230b554d188462967d07be70d638a",
-          "title": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug / How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "title_zh": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug",
-          "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "title_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8131,
-      "importance": 0.8131,
-      "importance_score": 0.8131,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7397,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T00:00:00Z",
-      "latest_at": "2026-12-11T00:00:00Z",
-      "primary_item": {
-        "id": "2f1cc88997e230b554d188462967d07be70d638a",
-        "title": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug / How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-        "title_zh": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug",
-        "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-        "title_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
-      }
-    },
-    {
-      "story_id": "story_2c69dc151c79",
-      "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "primary_url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b90e249ec1723335395375dac52a0d68276e48d3",
-          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "title_zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？",
-          "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "title_original": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/training-swarms-part-2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "b90e249ec1723335395375dac52a0d68276e48d3",
-          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "title_zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？",
-          "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "title_original": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/training-swarms-part-2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8131,
-      "importance": 0.8131,
-      "importance_score": 0.8131,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7397,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T00:00:00Z",
-      "latest_at": "2026-12-11T00:00:00Z",
-      "primary_item": {
-        "id": "b90e249ec1723335395375dac52a0d68276e48d3",
-        "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-        "title_zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？",
-        "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-        "title_original": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/training-swarms-part-2",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -716,21 +410,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.728,
+      "importance": 0.728,
+      "importance_score": 0.728,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9576,
+        "recency": 0.7799,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-11T17:52:50.161586Z",
       "latest_at": "2026-12-11T17:52:50.161586Z",
@@ -750,7 +443,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -798,21 +491,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7551,
-      "importance": 0.7551,
-      "importance_score": 0.7551,
+      "score": 0.724,
+      "importance": 0.724,
+      "importance_score": 0.724,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9303,
+        "recency": 0.7577,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-11T15:52:50.161586Z",
       "latest_at": "2026-12-11T15:52:50.161586Z",
@@ -832,7 +524,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -880,21 +572,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7551,
-      "importance": 0.7551,
-      "importance_score": 0.7551,
+      "score": 0.724,
+      "importance": 0.724,
+      "importance_score": 0.724,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9303,
+        "recency": 0.7577,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-11T15:52:50.161586Z",
       "latest_at": "2026-12-11T15:52:50.161586Z",
@@ -914,7 +605,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -962,21 +653,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7551,
-      "importance": 0.7551,
-      "importance_score": 0.7551,
+      "score": 0.724,
+      "importance": 0.724,
+      "importance_score": 0.724,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9303,
+        "recency": 0.7577,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-11T15:52:50.161586Z",
       "latest_at": "2026-12-11T15:52:50.161586Z",
@@ -996,7 +686,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -1044,21 +734,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.722,
+      "importance": 0.722,
+      "importance_score": 0.722,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.917,
+        "recency": 0.7468,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-11T14:52:50.161586Z",
       "latest_at": "2026-12-11T14:52:50.161586Z",
@@ -1078,7 +767,175 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
+      }
+    },
+    {
+      "story_id": "story_6ce235408308",
+      "title": "搜索投机：AI操纵研究来证明自己的观点",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "primary_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "source": "www.danshapiro.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
+          "title": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": null,
+          "title_original": "搜索投机：AI操纵研究来证明自己的观点",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "www.danshapiro.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T10:31:36.275000Z"
+        },
+        {
+          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "title_original": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": "Search smuggling: AI rigs its research to prove its point",
+          "title_original": "Search smuggling: AI rigs its research to prove its point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
+          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
+          "title_zh": "搜索走私：人工智能通过研究来证明其观点",
+          "title_en": "Search smuggling: AI rigs its research to prove its point",
+          "title_original": "Search smuggling: AI rigs its research to prove its point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50863065",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T06:09:21Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.danshapiro.com"
+      ],
+      "items": [
+        {
+          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
+          "title": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": null,
+          "title_original": "搜索投机：AI操纵研究来证明自己的观点",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "www.danshapiro.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T10:31:36.275000Z"
+        },
+        {
+          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "title_original": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": "Search smuggling: AI rigs its research to prove its point",
+          "title_original": "Search smuggling: AI rigs its research to prove its point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
+          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
+          "title_zh": "搜索走私：人工智能通过研究来证明其观点",
+          "title_en": "Search smuggling: AI rigs its research to prove its point",
+          "title_original": "Search smuggling: AI rigs its research to prove its point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50863065",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T06:09:21Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5943,
+      "importance": 0.5943,
+      "importance_score": 0.5943,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9918,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T06:09:21Z",
+      "latest_at": "2026-12-12T10:31:36.275000Z",
+      "primary_item": {
+        "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
+        "title": "搜索投机：AI操纵研究来证明自己的观点",
+        "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+        "title_en": null,
+        "title_original": "搜索投机：AI操纵研究来证明自己的观点",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+        "source": "www.danshapiro.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -1126,21 +983,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.722,
+      "importance": 0.722,
+      "importance_score": 0.722,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.917,
+        "recency": 0.7468,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-11T14:52:50.161586Z",
       "latest_at": "2026-12-11T14:52:50.161586Z",
@@ -1160,116 +1016,314 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
-      "story_id": "story_1259bfc9ff85",
-      "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "primary_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "source_name": "Curated Media",
+      "story_id": "story_f6a5484a3978",
+      "title": "大规模进化策略：超越强化学习的 LLM 微调",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "primary_url": "https://arxiv.org/abs/2509.24372",
+      "source": "arxiv.org",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "db3b51e9890ecd73b936e687ca2a25010c727a33",
-          "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-          "title_en": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_original": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": null,
+          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-10T21:59:56Z"
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T20:55:29.693000Z"
         },
         {
-          "id": "e80760c3e01ab5a7648d0ee06f3162f280fa1964",
-          "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-          "title_en": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_original": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T17:12:56Z"
+        },
+        {
+          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
+          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：LLM微调超越强化学习",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855968",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:12:56Z"
+        },
+        {
+          "id": "0834b3488d2ea481a2a6ebbfc4a4580320fce543",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-10T21:59:56Z"
+          "published_at": "2026-12-11T17:12:56Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 4,
       "source_names": [
-        "The Verge"
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "arxiv.org",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "db3b51e9890ecd73b936e687ca2a25010c727a33",
-          "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-          "title_en": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_original": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": null,
+          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-10T21:59:56Z"
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T20:55:29.693000Z"
         },
         {
-          "id": "e80760c3e01ab5a7648d0ee06f3162f280fa1964",
-          "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-          "title_en": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_original": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T17:12:56Z"
+        },
+        {
+          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
+          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：LLM微调超越强化学习",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855968",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:12:56Z"
+        },
+        {
+          "id": "0834b3488d2ea481a2a6ebbfc4a4580320fce543",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-10T21:59:56Z"
+          "published_at": "2026-12-11T17:12:56Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5898,
-      "importance": 0.5898,
-      "importance_score": 0.5898,
-      "importance_label": "值得关注",
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5625,
+      "importance": 0.5625,
+      "importance_score": 0.5625,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.5328,
-        "source_tier": 0.58,
-        "ai_relevance": 0.74,
-        "recency": 0.7186,
-        "story_heat": 0.25
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.815,
+        "story_heat": 0.75
       },
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-10T21:59:56Z",
-      "latest_at": "2026-12-10T21:59:56Z",
+      "earliest_at": "2026-12-11T17:12:56Z",
+      "latest_at": "2026-12-11T20:55:29.693000Z",
       "primary_item": {
-        "id": "db3b51e9890ecd73b936e687ca2a25010c727a33",
-        "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-        "title_en": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "title_original": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+        "title": "大规模进化策略：超越强化学习的 LLM 微调",
+        "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+        "title_en": null,
+        "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-        "source": "The Verge",
-        "source_name": "Curated Media"
+        "url": "https://arxiv.org/abs/2509.24372",
+        "source": "arxiv.org",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
+      }
+    },
+    {
+      "story_id": "story_c124c3f18c8c",
+      "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "primary_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "artificialanalysis.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
+          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_en": null,
+          "title_original": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "artificialanalysis.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T23:19:27.533000Z"
+        },
+        {
+          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
+          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T21:12:51Z"
+        },
+        {
+          "id": "3714d7264a4b124ab342ad5422922a2c17070c24",
+          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50859326",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T21:12:51Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "artificialanalysis.ai",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
+          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_en": null,
+          "title_original": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "artificialanalysis.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T23:19:27.533000Z"
+        },
+        {
+          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
+          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T21:12:51Z"
+        },
+        {
+          "id": "3714d7264a4b124ab342ad5422922a2c17070c24",
+          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50859326",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T21:12:51Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5427,
+      "importance": 0.5427,
+      "importance_score": 0.5427,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8437,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T21:12:51Z",
+      "latest_at": "2026-12-11T23:19:27.533000Z",
+      "primary_item": {
+        "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
+        "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+        "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+        "title_en": null,
+        "title_original": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "source": "artificialanalysis.ai",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -1317,21 +1371,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.722,
+      "importance": 0.722,
+      "importance_score": 0.722,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.917,
+        "recency": 0.7468,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-11T14:52:50.161586Z",
       "latest_at": "2026-12-11T14:52:50.161586Z",
@@ -1351,285 +1404,256 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
-      "story_id": "story_f6a5484a3978",
-      "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "primary_url": "https://arxiv.org/abs/2509.24372",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_add9aae3ddd7",
+      "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "primary_url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
-          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：LLM微调超越强化学习",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": null,
+          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T17:12:56Z"
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T17:43:41.901000Z"
         },
         {
-          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
-          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：LLM微调超越强化学习",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855968",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T17:12:56Z"
-        },
-        {
-          "id": "0834b3488d2ea481a2a6ebbfc4a4580320fce543",
-          "title": "我们可能不再需要反向传播来微调LLM / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "title_zh": "我们可能不再需要反向传播来微调LLM",
-          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-11T17:12:56Z"
+          "published_at": "2026-12-11T16:36:22Z"
+        },
+        {
+          "id": "c0583bde0500b0e305889479780644d2dc6c8d40",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T16:36:22Z"
         }
       ],
       "source_count": 3,
       "source_names": [
         "Hacker News",
         "Hacker News · 24h最热",
-        "hackernews"
+        "twitter.com"
       ],
       "items": [
         {
-          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
-          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：LLM微调超越强化学习",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": null,
+          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T17:12:56Z"
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T17:43:41.901000Z"
         },
         {
-          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
-          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：LLM微调超越强化学习",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855968",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T17:12:56Z"
-        },
-        {
-          "id": "0834b3488d2ea481a2a6ebbfc4a4580320fce543",
-          "title": "我们可能不再需要反向传播来微调LLM / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "title_zh": "我们可能不再需要反向传播来微调LLM",
-          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-11T17:12:56Z"
+          "published_at": "2026-12-11T16:36:22Z"
+        },
+        {
+          "id": "c0583bde0500b0e305889479780644d2dc6c8d40",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T16:36:22Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5615,
-      "importance": 0.5615,
-      "importance_score": 0.5615,
+      "score": 0.5309,
+      "importance": 0.5309,
+      "importance_score": 0.5309,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9485,
+        "recency": 0.7782,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-11T17:12:56Z",
-      "latest_at": "2026-12-11T17:12:56Z",
+      "earliest_at": "2026-12-11T16:36:22Z",
+      "latest_at": "2026-12-11T17:43:41.901000Z",
       "primary_item": {
-        "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
-        "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "title_zh": "大规模进化策略：LLM微调超越强化学习",
-        "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://arxiv.org/abs/2509.24372",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
-      }
-    },
-    {
-      "story_id": "story_1f8e5dd7d473",
-      "title": "OpenFace——开源 AI 模型的永久档案库",
-      "url": "https://openface.co",
-      "primary_url": "https://openface.co",
-      "source": "openface.co",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a22411869deb9317db76fb2dd28a0e0ad0836a67",
-          "title": "OpenFace——开源 AI 模型的永久档案库",
-          "title_zh": "OpenFace——开源 AI 模型的永久档案库",
-          "title_en": null,
-          "title_original": "OpenFace——开源 AI 模型的永久档案库",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openface.co",
-          "source": "openface.co",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T13:59:47.803000Z"
-        },
-        {
-          "id": "c466f5450147f5f5712aaf0d3321de3a16fbb4c9",
-          "title": "OpenFace——开源 AI 模型的永久档案库 / OpenFace – A permanent archive for open-source AI models",
-          "title_zh": "OpenFace——开源 AI 模型的永久档案库",
-          "title_en": "OpenFace – A permanent archive for open-source AI models",
-          "title_original": "OpenFace – A permanent archive for open-source AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openface.co",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T08:57:01Z"
-        },
-        {
-          "id": "64ead6a3f49f8273c47b9c0f56006dddbf120ecb",
-          "title": "OpenFace – 开源 AI 模型的永久存档 / OpenFace – A permanent archive for open-source AI models",
-          "title_zh": "OpenFace – 开源 AI 模型的永久存档",
-          "title_en": "OpenFace – A permanent archive for open-source AI models",
-          "title_original": "OpenFace – A permanent archive for open-source AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50850418",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T08:57:01Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "openface.co"
-      ],
-      "items": [
-        {
-          "id": "a22411869deb9317db76fb2dd28a0e0ad0836a67",
-          "title": "OpenFace——开源 AI 模型的永久档案库",
-          "title_zh": "OpenFace——开源 AI 模型的永久档案库",
-          "title_en": null,
-          "title_original": "OpenFace——开源 AI 模型的永久档案库",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openface.co",
-          "source": "openface.co",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T13:59:47.803000Z"
-        },
-        {
-          "id": "c466f5450147f5f5712aaf0d3321de3a16fbb4c9",
-          "title": "OpenFace——开源 AI 模型的永久档案库 / OpenFace – A permanent archive for open-source AI models",
-          "title_zh": "OpenFace——开源 AI 模型的永久档案库",
-          "title_en": "OpenFace – A permanent archive for open-source AI models",
-          "title_original": "OpenFace – A permanent archive for open-source AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openface.co",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T08:57:01Z"
-        },
-        {
-          "id": "64ead6a3f49f8273c47b9c0f56006dddbf120ecb",
-          "title": "OpenFace – 开源 AI 模型的永久存档 / OpenFace – A permanent archive for open-source AI models",
-          "title_zh": "OpenFace – 开源 AI 模型的永久存档",
-          "title_en": "OpenFace – A permanent archive for open-source AI models",
-          "title_original": "OpenFace – A permanent archive for open-source AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50850418",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T08:57:01Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5538,
-      "importance": 0.5538,
-      "importance_score": 0.5538,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9054,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T08:57:01Z",
-      "latest_at": "2026-12-11T13:59:47.803000Z",
-      "primary_item": {
-        "id": "a22411869deb9317db76fb2dd28a0e0ad0836a67",
-        "title": "OpenFace——开源 AI 模型的永久档案库",
-        "title_zh": "OpenFace——开源 AI 模型的永久档案库",
+        "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
+        "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+        "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
         "title_en": null,
-        "title_original": "OpenFace——开源 AI 模型的永久档案库",
+        "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openface.co",
-        "source": "openface.co",
+        "url": "https://twitter.com/jcenters/status/2131159012800626885",
+        "source": "twitter.com",
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
+      }
+    },
+    {
+      "story_id": "story_c44923154451",
+      "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "url": "https://rdui.app",
+      "primary_url": "https://rdui.app",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "3fcf73b7a396d10e464ad81a420107ef58d8ef7c",
+          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://rdui.app",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T03:38:42Z"
+        },
+        {
+          "id": "4ccf55cb14b1df8bde33e30389e9665480a007eb",
+          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50862399",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T03:38:42Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "3fcf73b7a396d10e464ad81a420107ef58d8ef7c",
+          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://rdui.app",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T03:38:42Z"
+        },
+        {
+          "id": "4ccf55cb14b1df8bde33e30389e9665480a007eb",
+          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50862399",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T03:38:42Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5274,
+      "importance": 0.5274,
+      "importance_score": 0.5274,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.898,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T03:38:42Z",
+      "latest_at": "2026-12-12T03:38:42Z",
+      "primary_item": {
+        "id": "3fcf73b7a396d10e464ad81a420107ef58d8ef7c",
+        "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+        "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://rdui.app",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -1735,15 +1759,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5525,
-      "importance": 0.5525,
-      "importance_score": 0.5525,
+      "score": 0.5225,
+      "importance": 0.5225,
+      "importance_score": 0.5225,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8984,
+        "recency": 0.7317,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1768,7 +1792,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
+      }
+    },
+    {
+      "story_id": "story_733863de6977",
+      "title": "Ask HN: 学习 AI 的技术书籍？",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "primary_url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
+          "title": "Ask HN: 学习 AI 的技术书籍？",
+          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+          "title_en": null,
+          "title_original": "Ask HN: 学习 AI 的技术书籍？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T00:55:28.757000Z"
+        },
+        {
+          "id": "8cb03ab5ef1e7332d6c6ad217a9d26af3b8d8526",
+          "title": "Ask HN: 学习 AI 的技术书籍？ / Ask HN: Technical Books for Learning AI?",
+          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+          "title_en": "Ask HN: Technical Books for Learning AI?",
+          "title_original": "Ask HN: Technical Books for Learning AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T15:57:15Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
+          "title": "Ask HN: 学习 AI 的技术书籍？",
+          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+          "title_en": null,
+          "title_original": "Ask HN: 学习 AI 的技术书籍？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T00:55:28.757000Z"
+        },
+        {
+          "id": "8cb03ab5ef1e7332d6c6ad217a9d26af3b8d8526",
+          "title": "Ask HN: 学习 AI 的技术书籍？ / Ask HN: Technical Books for Learning AI?",
+          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+          "title_en": "Ask HN: Technical Books for Learning AI?",
+          "title_original": "Ask HN: Technical Books for Learning AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T15:57:15Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5212,
+      "importance": 0.5212,
+      "importance_score": 0.5212,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8634,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T15:57:15Z",
+      "latest_at": "2026-12-12T00:55:28.757000Z",
+      "primary_item": {
+        "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
+        "title": "Ask HN: 学习 AI 的技术书籍？",
+        "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+        "title_en": null,
+        "title_original": "Ask HN: 学习 AI 的技术书籍？",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=50854831",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
@@ -1816,21 +1950,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
+      "score": 0.7201,
+      "importance": 0.7201,
+      "importance_score": 0.7201,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9039,
+        "recency": 0.7361,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-11T13:52:50.161586Z",
       "latest_at": "2026-12-11T13:52:50.161586Z",
@@ -1850,117 +1983,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     },
     {
-      "story_id": "story_add9aae3ddd7",
-      "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "primary_url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "source": "twitter.com",
+      "story_id": "story_54de0f065313",
+      "title": "密码学研究人员的一份声明",
+      "url": "https://cryptography-letter.ai",
+      "primary_url": "https://cryptography-letter.ai",
+      "source": "cryptography-letter.ai",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "id": "9988cb1e511e56123670eb6144995afb2e1ae3c1",
+          "title": "密码学研究人员的一份声明",
+          "title_zh": "密码学研究人员的一份声明",
           "title_en": null,
-          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_original": "密码学研究人员的一份声明",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "twitter.com",
+          "url": "https://cryptography-letter.ai",
+          "source": "cryptography-letter.ai",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-11T17:43:41.901000Z"
+          "published_at": "2026-12-11T17:27:33.981000Z"
         },
         {
-          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "id": "5f3fe99cb5a721317512d0d949768fb94aa6398f",
+          "title": "密码学研究人员的一份声明 / A Statement from Cryptography Researchers",
+          "title_zh": "密码学研究人员的一份声明",
+          "title_en": "A Statement from Cryptography Researchers",
+          "title_original": "A Statement from Cryptography Researchers",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T16:36:22Z"
+          "url": "https://cryptography-letter.ai",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T13:13:34Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "twitter.com"
+        "Hacker News · 24h最热",
+        "cryptography-letter.ai"
       ],
       "items": [
         {
-          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "id": "9988cb1e511e56123670eb6144995afb2e1ae3c1",
+          "title": "密码学研究人员的一份声明",
+          "title_zh": "密码学研究人员的一份声明",
           "title_en": null,
-          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_original": "密码学研究人员的一份声明",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "twitter.com",
+          "url": "https://cryptography-letter.ai",
+          "source": "cryptography-letter.ai",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-11T17:43:41.901000Z"
+          "published_at": "2026-12-11T17:27:33.981000Z"
         },
         {
-          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "id": "5f3fe99cb5a721317512d0d949768fb94aa6398f",
+          "title": "密码学研究人员的一份声明 / A Statement from Cryptography Researchers",
+          "title_zh": "密码学研究人员的一份声明",
+          "title_en": "A Statement from Cryptography Researchers",
+          "title_original": "A Statement from Cryptography Researchers",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T16:36:22Z"
+          "url": "https://cryptography-letter.ai",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T13:13:34Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5378,
-      "importance": 0.5378,
-      "importance_score": 0.5378,
+      "score": 0.5053,
+      "importance": 0.5053,
+      "importance_score": 0.5053,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9555,
+        "recency": 0.7752,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-11T16:36:22Z",
-      "latest_at": "2026-12-11T17:43:41.901000Z",
+      "earliest_at": "2026-12-11T13:13:34Z",
+      "latest_at": "2026-12-11T17:27:33.981000Z",
       "primary_item": {
-        "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-        "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-        "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+        "id": "9988cb1e511e56123670eb6144995afb2e1ae3c1",
+        "title": "密码学研究人员的一份声明",
+        "title_zh": "密码学研究人员的一份声明",
         "title_en": null,
-        "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+        "title_original": "密码学研究人员的一份声明",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://twitter.com/jcenters/status/2131159012800626885",
-        "source": "twitter.com",
+        "url": "https://cryptography-letter.ai",
+        "source": "cryptography-letter.ai",
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:56:51.597098Z"
+        "scored_at": "2026-12-12T11:09:28.803313Z"
       }
     }
   ]
