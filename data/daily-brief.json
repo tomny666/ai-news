@@ -1,142 +1,29 @@
 {
-  "generated_at": "2026-12-12T11:05:42.128317Z",
+  "generated_at": "2026-12-13T02:54:20.857912Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 6,
   "items": [
     {
-      "story_id": "story_12f3ef645335",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
-          "title": "Introducing GPT‑6.3 Astra",
-          "title_zh": null,
-          "title_en": "Introducing GPT‑6.3 Astra",
-          "title_original": "Introducing GPT‑6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T19:00:00Z"
-        },
-        {
-          "id": "b2b915f661466e6c77d0773084b4ed4abff9329f",
-          "title": "GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra",
-          "title_original": "GPT-6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T19:19:47.276000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "OpenAI News",
-        "openai.com"
-      ],
-      "items": [
-        {
-          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
-          "title": "Introducing GPT‑6.3 Astra",
-          "title_zh": null,
-          "title_en": "Introducing GPT‑6.3 Astra",
-          "title_original": "Introducing GPT‑6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T19:00:00Z"
-        },
-        {
-          "id": "b2b915f661466e6c77d0773084b4ed4abff9329f",
-          "title": "GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra",
-          "title_original": "GPT-6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T19:19:47.276000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8477,
-      "importance": 0.8477,
-      "importance_score": 0.8477,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7926,
-        "story_heat": 0.25
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T19:00:00Z",
-      "latest_at": "2026-12-11T19:19:47.276000Z",
-      "primary_item": {
-        "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
-        "title": "Introducing GPT‑6.3 Astra",
-        "title_zh": null,
-        "title_en": "Introducing GPT‑6.3 Astra",
-        "title_original": "Introducing GPT‑6.3 Astra",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_626c961bc7d6",
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "story_id": "story_c2204d32305e",
+      "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "primary_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
-          "title": "GPT-6.3 Astra in GitHub Copilot",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra in GitHub Copilot",
-          "title_original": "GPT-6.3 Astra in GitHub Copilot",
+          "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
+          "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+          "title_zh": "GitHub Copilot 中的决策模型",
+          "title_en": "Decision models in GitHub Copilot",
+          "title_original": "Decision models in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-12T00:36:06Z"
+          "published_at": "2026-12-12T20:14:56Z"
         }
       ],
       "source_count": 1,
@@ -145,197 +32,31 @@
       ],
       "items": [
         {
-          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
-          "title": "GPT-6.3 Astra in GitHub Copilot",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra in GitHub Copilot",
-          "title_original": "GPT-6.3 Astra in GitHub Copilot",
+          "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
+          "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+          "title_zh": "GitHub Copilot 中的决策模型",
+          "title_en": "Decision models in GitHub Copilot",
+          "title_original": "Decision models in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-12T00:36:06Z"
+          "published_at": "2026-12-12T20:14:56Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8347,
-      "importance": 0.8347,
-      "importance_score": 0.8347,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8594,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-12T00:36:06Z",
-      "latest_at": "2026-12-12T00:36:06Z",
-      "primary_item": {
-        "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
-        "title": "GPT-6.3 Astra in GitHub Copilot",
-        "title_zh": null,
-        "title_en": "GPT-6.3 Astra in GitHub Copilot",
-        "title_original": "GPT-6.3 Astra in GitHub Copilot",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_47abc8c770c9",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "primary_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
-          "title": "Easing power grid congestion",
-          "title_zh": null,
-          "title_en": "Easing power grid congestion",
-          "title_original": "Easing power grid congestion",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T14:59:34Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
-          "title": "Easing power grid congestion",
-          "title_zh": null,
-          "title_en": "Easing power grid congestion",
-          "title_original": "Easing power grid congestion",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T14:59:34Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7986,
-      "importance": 0.7986,
-      "importance_score": 0.7986,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.748,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T14:59:34Z",
-      "latest_at": "2026-12-11T14:59:34Z",
-      "primary_item": {
-        "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
-        "title": "Easing power grid congestion",
-        "title_zh": null,
-        "title_en": "Easing power grid congestion",
-        "title_original": "Easing power grid congestion",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_53456d036290",
-      "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
-      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
-          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
-          "title_zh": "GitHub Copilot 使用情况报告的改进",
-          "title_en": "Improvements to GitHub Copilot usage reporting",
-          "title_original": "Improvements to GitHub Copilot usage reporting",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:11:13Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
-          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
-          "title_zh": "GitHub Copilot 使用情况报告的改进",
-          "title_en": "Improvements to GitHub Copilot usage reporting",
-          "title_original": "Improvements to GitHub Copilot usage reporting",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:11:13Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8258,
-      "importance": 0.8258,
-      "importance_score": 0.8258,
+      "score": 0.8355,
+      "importance": 0.8355,
+      "importance_score": 0.8355,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8543,
+        "recency": 0.9083,
         "story_heat": 0.0
       },
       "category": "official",
@@ -344,17 +65,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-12T00:11:13Z",
-      "latest_at": "2026-12-12T00:11:13Z",
+      "earliest_at": "2026-12-12T20:14:56Z",
+      "latest_at": "2026-12-12T20:14:56Z",
       "primary_item": {
-        "id": "69fa178938e34606202a1cf72611229e5f5a6146",
-        "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
-        "title_zh": "GitHub Copilot 使用情况报告的改进",
-        "title_en": "Improvements to GitHub Copilot usage reporting",
-        "title_original": "Improvements to GitHub Copilot usage reporting",
+        "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
+        "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+        "title_zh": "GitHub Copilot 中的决策模型",
+        "title_en": "Decision models in GitHub Copilot",
+        "title_original": "Decision models in GitHub Copilot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+        "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -362,412 +83,285 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
+        "scored_at": "2026-12-13T02:58:07.681455Z"
       }
     },
     {
-      "story_id": "story_af4ab249baee",
-      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-      "url": "https://www.aibase.com/news/32859",
-      "primary_url": "https://www.aibase.com/news/32859",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_60c27bfb5374",
+      "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "primary_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
       "sources": [
         {
-          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_en": null,
-          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "id": "a4fc422799e5527722b62f1c4a515e1e7b5e212f",
+          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "title_zh": "据报道 OpenAI 收入大幅放缓",
+          "title_en": "OpenAI reportedly sees major revenue slowdown",
+          "title_original": "OpenAI reportedly sees major revenue slowdown",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32859",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T17:52:50.161586Z"
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-12T17:27:55Z"
+        },
+        {
+          "id": "f8299996ed598e46369d9cac9ed697d86042049c",
+          "title": "据报道，OpenAI收入增长大幅放缓",
+          "title_zh": "据报道，OpenAI收入增长大幅放缓",
+          "title_en": null,
+          "title_original": "据报道，OpenAI收入增长大幅放缓",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "www.wsj.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T00:55:30.108000Z"
+        },
+        {
+          "id": "60c4858a222f5938d3a1c73f9109f2cf819f368b",
+          "title": "据报道，OpenAI收入增长大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "title_zh": "据报道，OpenAI收入增长大幅放缓",
+          "title_en": "OpenAI reportedly sees major revenue slowdown",
+          "title_original": "OpenAI reportedly sees major revenue slowdown",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T21:00:02Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "AIbase"
+        "Hacker News",
+        "TechCrunch AI",
+        "www.wsj.com"
       ],
       "items": [
         {
-          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_en": null,
-          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "id": "a4fc422799e5527722b62f1c4a515e1e7b5e212f",
+          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "title_zh": "据报道 OpenAI 收入大幅放缓",
+          "title_en": "OpenAI reportedly sees major revenue slowdown",
+          "title_original": "OpenAI reportedly sees major revenue slowdown",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32859",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T17:52:50.161586Z"
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-12T17:27:55Z"
+        },
+        {
+          "id": "f8299996ed598e46369d9cac9ed697d86042049c",
+          "title": "据报道，OpenAI收入增长大幅放缓",
+          "title_zh": "据报道，OpenAI收入增长大幅放缓",
+          "title_en": null,
+          "title_original": "据报道，OpenAI收入增长大幅放缓",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "www.wsj.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T00:55:30.108000Z"
+        },
+        {
+          "id": "60c4858a222f5938d3a1c73f9109f2cf819f368b",
+          "title": "据报道，OpenAI收入增长大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "title_zh": "据报道，OpenAI收入增长大幅放缓",
+          "title_en": "OpenAI reportedly sees major revenue slowdown",
+          "title_original": "OpenAI reportedly sees major revenue slowdown",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T21:00:02Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.728,
-      "importance": 0.728,
-      "importance_score": 0.728,
-      "importance_label": "行业动态",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.6633,
+      "importance": 0.6633,
+      "importance_score": 0.6633,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7799,
-        "story_heat": 0.0
+        "editorial": 0.5688,
+        "source_tier": 0.58,
+        "ai_relevance": 0.79,
+        "recency": 0.8726,
+        "story_heat": 0.5
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-11T17:52:50.161586Z",
-      "latest_at": "2026-12-11T17:52:50.161586Z",
+      "earliest_at": "2026-12-12T17:27:55Z",
+      "latest_at": "2026-12-13T00:55:30.108000Z",
       "primary_item": {
-        "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-        "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-        "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-        "title_en": null,
-        "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "id": "a4fc422799e5527722b62f1c4a515e1e7b5e212f",
+        "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+        "title_zh": "据报道 OpenAI 收入大幅放缓",
+        "title_en": "OpenAI reportedly sees major revenue slowdown",
+        "title_original": "OpenAI reportedly sees major revenue slowdown",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32859",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
+        "scored_at": "2026-12-13T02:58:07.681455Z"
       }
     },
     {
-      "story_id": "story_cc0196b3e6a5",
-      "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
-      "url": "https://www.aibase.com/news/32855",
-      "primary_url": "https://www.aibase.com/news/32855",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_6a0af59a5905",
+      "title": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
+      "url": "https://math.mit.edu/~drew/erh",
+      "primary_url": "https://math.mit.edu/~drew/erh",
+      "source": "math.mit.edu",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
-          "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
-          "title_zh": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+          "id": "d18fa1bee27ec5a708f3ca47daecea8a982dd8af",
+          "title": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
+          "title_zh": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
           "title_en": null,
-          "title_original": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+          "title_original": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32855",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T15:52:50.161586Z"
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "math.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T00:55:30.162000Z"
+        },
+        {
+          "id": "e5a4764bf04fe1e61c152d6d655d000c0f3bb7e5",
+          "title": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title_zh": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
+          "title_en": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title_original": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T22:48:46Z"
+        },
+        {
+          "id": "d281ffdad3657185caf6b7c5646a0d6078728eec",
+          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title_zh": "OpenAI 对扩展黎曼假设的证明通过了精益检查",
+          "title_en": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title_original": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50870672",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T22:48:46Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "AIbase"
+        "Hacker News",
+        "hackernews",
+        "math.mit.edu"
       ],
       "items": [
         {
-          "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
-          "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
-          "title_zh": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+          "id": "d18fa1bee27ec5a708f3ca47daecea8a982dd8af",
+          "title": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
+          "title_zh": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
           "title_en": null,
-          "title_original": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+          "title_original": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32855",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T15:52:50.161586Z"
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "math.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T00:55:30.162000Z"
+        },
+        {
+          "id": "e5a4764bf04fe1e61c152d6d655d000c0f3bb7e5",
+          "title": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title_zh": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
+          "title_en": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title_original": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T22:48:46Z"
+        },
+        {
+          "id": "d281ffdad3657185caf6b7c5646a0d6078728eec",
+          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title_zh": "OpenAI 对扩展黎曼假设的证明通过了精益检查",
+          "title_en": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title_original": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50870672",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T22:48:46Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.724,
-      "importance": 0.724,
-      "importance_score": 0.724,
-      "importance_label": "行业动态",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5657,
+      "importance": 0.5657,
+      "importance_score": 0.5657,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7577,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9718,
+        "story_heat": 0.5
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-11T15:52:50.161586Z",
-      "latest_at": "2026-12-11T15:52:50.161586Z",
+      "earliest_at": "2026-12-12T22:48:46Z",
+      "latest_at": "2026-12-13T00:55:30.162000Z",
       "primary_item": {
-        "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
-        "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
-        "title_zh": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+        "id": "d18fa1bee27ec5a708f3ca47daecea8a982dd8af",
+        "title": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
+        "title_zh": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
         "title_en": null,
-        "title_original": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+        "title_original": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32855",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "url": "https://math.mit.edu/~drew/erh",
+        "source": "math.mit.edu",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_cd54ad5b1263",
-      "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-      "url": "https://www.aibase.com/news/32856",
-      "primary_url": "https://www.aibase.com/news/32856",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
-          "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-          "title_zh": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-          "title_en": null,
-          "title_original": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32856",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T15:52:50.161586Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
-          "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-          "title_zh": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-          "title_en": null,
-          "title_original": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32856",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T15:52:50.161586Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.724,
-      "importance": 0.724,
-      "importance_score": 0.724,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7577,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T15:52:50.161586Z",
-      "latest_at": "2026-12-11T15:52:50.161586Z",
-      "primary_item": {
-        "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
-        "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-        "title_zh": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-        "title_en": null,
-        "title_original": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32856",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_8d148885a62e",
-      "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-      "url": "https://www.aibase.com/news/32857",
-      "primary_url": "https://www.aibase.com/news/32857",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
-          "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-          "title_zh": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-          "title_en": null,
-          "title_original": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32857",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T15:52:50.161586Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
-          "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-          "title_zh": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-          "title_en": null,
-          "title_original": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32857",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T15:52:50.161586Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.724,
-      "importance": 0.724,
-      "importance_score": 0.724,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7577,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T15:52:50.161586Z",
-      "latest_at": "2026-12-11T15:52:50.161586Z",
-      "primary_item": {
-        "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
-        "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-        "title_zh": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-        "title_en": null,
-        "title_original": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32857",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_1ca9acd696b4",
-      "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-      "url": "https://www.aibase.com/news/32853",
-      "primary_url": "https://www.aibase.com/news/32853",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e67abb0cde8b806e744187b0293834785460edc8",
-          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "title_zh": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "title_en": null,
-          "title_original": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32853",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T14:52:50.161586Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e67abb0cde8b806e744187b0293834785460edc8",
-          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "title_zh": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "title_en": null,
-          "title_original": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32853",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T14:52:50.161586Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.722,
-      "importance": 0.722,
-      "importance_score": 0.722,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7468,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T14:52:50.161586Z",
-      "latest_at": "2026-12-11T14:52:50.161586Z",
-      "primary_item": {
-        "id": "e67abb0cde8b806e744187b0293834785460edc8",
-        "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-        "title_zh": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-        "title_en": null,
-        "title_original": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32853",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
+        "scored_at": "2026-12-13T02:58:07.681455Z"
       }
     },
     {
@@ -902,15 +496,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5943,
-      "importance": 0.5943,
-      "importance_score": 0.5943,
+      "score": 0.5579,
+      "importance": 0.5579,
+      "importance_score": 0.5579,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9918,
+        "recency": 0.7894,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -935,615 +529,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
+        "scored_at": "2026-12-13T02:58:07.681455Z"
       }
     },
     {
-      "story_id": "story_0a0263ac5a9c",
-      "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-      "url": "https://www.aibase.com/news/32852",
-      "primary_url": "https://www.aibase.com/news/32852",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
-          "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-          "title_zh": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-          "title_en": null,
-          "title_original": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32852",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T14:52:50.161586Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
-          "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-          "title_zh": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-          "title_en": null,
-          "title_original": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32852",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T14:52:50.161586Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.722,
-      "importance": 0.722,
-      "importance_score": 0.722,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7468,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T14:52:50.161586Z",
-      "latest_at": "2026-12-11T14:52:50.161586Z",
-      "primary_item": {
-        "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
-        "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-        "title_zh": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-        "title_en": null,
-        "title_original": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32852",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_f6a5484a3978",
-      "title": "大规模进化策略：超越强化学习的 LLM 微调",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "primary_url": "https://arxiv.org/abs/2509.24372",
-      "source": "arxiv.org",
+      "story_id": "story_112d9c93c464",
+      "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "primary_url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "source": "github.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "id": "095d14653f1eb3a171a8400dd87880060a51d605",
+          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+          "title_zh": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
           "title_en": null,
-          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_original": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "arxiv.org",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "source": "github.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-11T20:55:29.693000Z"
+          "published_at": "2026-12-12T23:51:36.138000Z"
         },
         {
-          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "id": "3d198d762a8f347623748214e7bd62f4a26a580a",
+          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf] / OpenAI claims a proof of Schanuel's conjecture [pdf]",
+          "title_zh": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+          "title_en": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+          "title_original": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T17:12:56Z"
-        },
-        {
-          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
-          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：LLM微调超越强化学习",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855968",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T17:12:56Z"
-        },
-        {
-          "id": "0834b3488d2ea481a2a6ebbfc4a4580320fce543",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调 / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-11T17:12:56Z"
+          "published_at": "2026-12-12T21:35:37Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 2,
       "source_names": [
         "Hacker News",
-        "Hacker News · 24h最热",
-        "arxiv.org",
-        "hackernews"
+        "github.com"
       ],
       "items": [
         {
-          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "id": "095d14653f1eb3a171a8400dd87880060a51d605",
+          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+          "title_zh": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
           "title_en": null,
-          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_original": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "arxiv.org",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "source": "github.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-11T20:55:29.693000Z"
+          "published_at": "2026-12-12T23:51:36.138000Z"
         },
         {
-          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "id": "3d198d762a8f347623748214e7bd62f4a26a580a",
+          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf] / OpenAI claims a proof of Schanuel's conjecture [pdf]",
+          "title_zh": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+          "title_en": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+          "title_original": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T17:12:56Z"
-        },
-        {
-          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
-          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：LLM微调超越强化学习",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855968",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T17:12:56Z"
-        },
-        {
-          "id": "0834b3488d2ea481a2a6ebbfc4a4580320fce543",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调 / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-11T17:12:56Z"
+          "published_at": "2026-12-12T21:35:37Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5625,
-      "importance": 0.5625,
-      "importance_score": 0.5625,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5381,
+      "importance": 0.5381,
+      "importance_score": 0.5381,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.815,
-        "story_heat": 0.75
+        "recency": 0.957,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-11T17:12:56Z",
-      "latest_at": "2026-12-11T20:55:29.693000Z",
+      "earliest_at": "2026-12-12T21:35:37Z",
+      "latest_at": "2026-12-12T23:51:36.138000Z",
       "primary_item": {
-        "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
-        "title": "大规模进化策略：超越强化学习的 LLM 微调",
-        "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+        "id": "095d14653f1eb3a171a8400dd87880060a51d605",
+        "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+        "title_zh": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
         "title_en": null,
-        "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+        "title_original": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://arxiv.org/abs/2509.24372",
-        "source": "arxiv.org",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "source": "github.com",
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_c124c3f18c8c",
-      "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "primary_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "artificialanalysis.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
-          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "title_en": null,
-          "title_original": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "source": "artificialanalysis.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T23:19:27.533000Z"
-        },
-        {
-          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
-          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T21:12:51Z"
-        },
-        {
-          "id": "3714d7264a4b124ab342ad5422922a2c17070c24",
-          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
-          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50859326",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T21:12:51Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "artificialanalysis.ai",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
-          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "title_en": null,
-          "title_original": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "source": "artificialanalysis.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T23:19:27.533000Z"
-        },
-        {
-          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
-          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T21:12:51Z"
-        },
-        {
-          "id": "3714d7264a4b124ab342ad5422922a2c17070c24",
-          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
-          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50859326",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T21:12:51Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5427,
-      "importance": 0.5427,
-      "importance_score": 0.5427,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8437,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T21:12:51Z",
-      "latest_at": "2026-12-11T23:19:27.533000Z",
-      "primary_item": {
-        "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
-        "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-        "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-        "title_en": null,
-        "title_original": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-        "source": "artificialanalysis.ai",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_047042213859",
-      "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-      "url": "https://www.aibase.com/news/32854",
-      "primary_url": "https://www.aibase.com/news/32854",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
-          "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-          "title_zh": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-          "title_en": null,
-          "title_original": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32854",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T14:52:50.161586Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
-          "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-          "title_zh": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-          "title_en": null,
-          "title_original": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32854",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T14:52:50.161586Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.722,
-      "importance": 0.722,
-      "importance_score": 0.722,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7468,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T14:52:50.161586Z",
-      "latest_at": "2026-12-11T14:52:50.161586Z",
-      "primary_item": {
-        "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
-        "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-        "title_zh": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-        "title_en": null,
-        "title_original": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32854",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_add9aae3ddd7",
-      "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "primary_url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": null,
-          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T17:43:41.901000Z"
-        },
-        {
-          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T16:36:22Z"
-        },
-        {
-          "id": "c0583bde0500b0e305889479780644d2dc6c8d40",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T16:36:22Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": null,
-          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T17:43:41.901000Z"
-        },
-        {
-          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T16:36:22Z"
-        },
-        {
-          "id": "c0583bde0500b0e305889479780644d2dc6c8d40",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T16:36:22Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5309,
-      "importance": 0.5309,
-      "importance_score": 0.5309,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7782,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T16:36:22Z",
-      "latest_at": "2026-12-11T17:43:41.901000Z",
-      "primary_item": {
-        "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-        "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-        "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-        "title_en": null,
-        "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/jcenters/status/2131159012800626885",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
+        "scored_at": "2026-12-13T02:58:07.681455Z"
       }
     },
     {
@@ -1620,15 +716,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5274,
-      "importance": 0.5274,
-      "importance_score": 0.5274,
+      "score": 0.4944,
+      "importance": 0.4944,
+      "importance_score": 0.4944,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.898,
+        "recency": 0.7147,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1650,450 +746,10 @@
         "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_5332371cb3a9",
-      "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "primary_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "impidev.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_en": null,
-          "title_original": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "impidev.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T13:27:41.849000Z"
-        },
-        {
-          "id": "11d69ffd7eb57151c09ecb3b0b768d844cca5bf2",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_original": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T12:28:05Z"
-        },
-        {
-          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
-          "title": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的LLM？ / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_zh": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的LLM？",
-          "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_original": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50852005",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T12:28:05Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "impidev.substack.com"
-      ],
-      "items": [
-        {
-          "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_en": null,
-          "title_original": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "impidev.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T13:27:41.849000Z"
-        },
-        {
-          "id": "11d69ffd7eb57151c09ecb3b0b768d844cca5bf2",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_original": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T12:28:05Z"
-        },
-        {
-          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
-          "title": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的LLM？ / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_zh": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的LLM？",
-          "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_original": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50852005",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T12:28:05Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5225,
-      "importance": 0.5225,
-      "importance_score": 0.5225,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7317,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T12:28:05Z",
-      "latest_at": "2026-12-11T13:27:41.849000Z",
-      "primary_item": {
-        "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
-        "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-        "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-        "title_en": null,
-        "title_original": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-        "source": "impidev.substack.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_733863de6977",
-      "title": "Ask HN: 学习 AI 的技术书籍？",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "primary_url": "https://news.ycombinator.com/item?id=50854831",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
-          "title": "Ask HN: 学习 AI 的技术书籍？",
-          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
-          "title_en": null,
-          "title_original": "Ask HN: 学习 AI 的技术书籍？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T00:55:28.757000Z"
-        },
-        {
-          "id": "8cb03ab5ef1e7332d6c6ad217a9d26af3b8d8526",
-          "title": "Ask HN: 学习 AI 的技术书籍？ / Ask HN: Technical Books for Learning AI?",
-          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
-          "title_en": "Ask HN: Technical Books for Learning AI?",
-          "title_original": "Ask HN: Technical Books for Learning AI?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T15:57:15Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
-          "title": "Ask HN: 学习 AI 的技术书籍？",
-          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
-          "title_en": null,
-          "title_original": "Ask HN: 学习 AI 的技术书籍？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T00:55:28.757000Z"
-        },
-        {
-          "id": "8cb03ab5ef1e7332d6c6ad217a9d26af3b8d8526",
-          "title": "Ask HN: 学习 AI 的技术书籍？ / Ask HN: Technical Books for Learning AI?",
-          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
-          "title_en": "Ask HN: Technical Books for Learning AI?",
-          "title_original": "Ask HN: Technical Books for Learning AI?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T15:57:15Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5212,
-      "importance": 0.5212,
-      "importance_score": 0.5212,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8634,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T15:57:15Z",
-      "latest_at": "2026-12-12T00:55:28.757000Z",
-      "primary_item": {
-        "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
-        "title": "Ask HN: 学习 AI 的技术书籍？",
-        "title_zh": "Ask HN: 学习 AI 的技术书籍？",
-        "title_en": null,
-        "title_original": "Ask HN: 学习 AI 的技术书籍？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=50854831",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_2810abe09612",
-      "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-      "url": "https://www.aibase.com/news/32851",
-      "primary_url": "https://www.aibase.com/news/32851",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "315c2bde1d0b2bb1be108ab3c3c93415d180f621",
-          "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-          "title_zh": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-          "title_en": null,
-          "title_original": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32851",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T13:52:50.161586Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "315c2bde1d0b2bb1be108ab3c3c93415d180f621",
-          "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-          "title_zh": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-          "title_en": null,
-          "title_original": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32851",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T13:52:50.161586Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7201,
-      "importance": 0.7201,
-      "importance_score": 0.7201,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7361,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T13:52:50.161586Z",
-      "latest_at": "2026-12-11T13:52:50.161586Z",
-      "primary_item": {
-        "id": "315c2bde1d0b2bb1be108ab3c3c93415d180f621",
-        "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-        "title_zh": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-        "title_en": null,
-        "title_original": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32851",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
-      }
-    },
-    {
-      "story_id": "story_54de0f065313",
-      "title": "密码学研究人员的一份声明",
-      "url": "https://cryptography-letter.ai",
-      "primary_url": "https://cryptography-letter.ai",
-      "source": "cryptography-letter.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9988cb1e511e56123670eb6144995afb2e1ae3c1",
-          "title": "密码学研究人员的一份声明",
-          "title_zh": "密码学研究人员的一份声明",
-          "title_en": null,
-          "title_original": "密码学研究人员的一份声明",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://cryptography-letter.ai",
-          "source": "cryptography-letter.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T17:27:33.981000Z"
-        },
-        {
-          "id": "5f3fe99cb5a721317512d0d949768fb94aa6398f",
-          "title": "密码学研究人员的一份声明 / A Statement from Cryptography Researchers",
-          "title_zh": "密码学研究人员的一份声明",
-          "title_en": "A Statement from Cryptography Researchers",
-          "title_original": "A Statement from Cryptography Researchers",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://cryptography-letter.ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T13:13:34Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "cryptography-letter.ai"
-      ],
-      "items": [
-        {
-          "id": "9988cb1e511e56123670eb6144995afb2e1ae3c1",
-          "title": "密码学研究人员的一份声明",
-          "title_zh": "密码学研究人员的一份声明",
-          "title_en": null,
-          "title_original": "密码学研究人员的一份声明",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://cryptography-letter.ai",
-          "source": "cryptography-letter.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T17:27:33.981000Z"
-        },
-        {
-          "id": "5f3fe99cb5a721317512d0d949768fb94aa6398f",
-          "title": "密码学研究人员的一份声明 / A Statement from Cryptography Researchers",
-          "title_zh": "密码学研究人员的一份声明",
-          "title_en": "A Statement from Cryptography Researchers",
-          "title_original": "A Statement from Cryptography Researchers",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://cryptography-letter.ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T13:13:34Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5053,
-      "importance": 0.5053,
-      "importance_score": 0.5053,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7752,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T13:13:34Z",
-      "latest_at": "2026-12-11T17:27:33.981000Z",
-      "primary_item": {
-        "id": "9988cb1e511e56123670eb6144995afb2e1ae3c1",
-        "title": "密码学研究人员的一份声明",
-        "title_zh": "密码学研究人员的一份声明",
-        "title_en": null,
-        "title_original": "密码学研究人员的一份声明",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://cryptography-letter.ai",
-        "source": "cryptography-letter.ai",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T11:09:28.803313Z"
+        "scored_at": "2026-12-13T02:58:07.681455Z"
       }
     }
   ]
