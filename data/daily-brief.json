@@ -1,8 +1,91 @@
 {
-  "generated_at": "2026-12-16T01:11:07.810699Z",
+  "generated_at": "2026-12-16T12:24:16.345780Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_882e616c91e4",
+      "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
+          "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
+          "title_zh": "每周计划对代码仓库进行 AI 扫描",
+          "title_en": "Weekly scheduled AI scans for repositories",
+          "title_original": "Weekly scheduled AI scans for repositories",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T11:50:25Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
+          "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
+          "title_zh": "每周计划对代码仓库进行 AI 扫描",
+          "title_en": "Weekly scheduled AI scans for repositories",
+          "title_original": "Weekly scheduled AI scans for repositories",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T11:50:25Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8425,
+      "importance": 0.8425,
+      "importance_score": 0.8425,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9919,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T11:50:25Z",
+      "latest_at": "2026-12-16T11:50:25Z",
+      "primary_item": {
+        "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
+        "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
+        "title_zh": "每周计划对代码仓库进行 AI 扫描",
+        "title_en": "Weekly scheduled AI scans for repositories",
+        "title_original": "Weekly scheduled AI scans for repositories",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T12:29:25.038723Z"
+      }
+    },
     {
       "story_id": "story_e398d0f564be",
       "title": "NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -48,15 +131,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8523,
-      "importance": 0.8523,
-      "importance_score": 0.8523,
+      "score": 0.828,
+      "importance": 0.828,
+      "importance_score": 0.828,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.9016,
+        "recency": 0.7668,
         "story_heat": 0.0
       },
       "category": "official",
@@ -83,113 +166,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
-      "story_id": "story_05328842237c",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
-          "title_en": "GitHub Copilot models deprecated on December 14, 2026",
-          "title_original": "GitHub Copilot models deprecated on December 14, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T21:59:30Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
-          "title_en": "GitHub Copilot models deprecated on December 14, 2026",
-          "title_original": "GitHub Copilot models deprecated on December 14, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T21:59:30Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8439,
-      "importance": 0.8439,
-      "importance_score": 0.8439,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9549,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T21:59:30Z",
-      "latest_at": "2026-12-15T21:59:30Z",
-      "primary_item": {
-        "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
-        "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-        "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
-        "title_en": "GitHub Copilot models deprecated on December 14, 2026",
-        "title_original": "GitHub Copilot models deprecated on December 14, 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
-      }
-    },
-    {
-      "story_id": "story_d19a1a1d8a1f",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "primary_url": "https://openai.com/index/the-judgement-bubble",
+      "story_id": "story_2023182472d3",
+      "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "primary_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-          "title": "The judgement bubble",
-          "title_zh": null,
-          "title_en": "The judgement bubble",
-          "title_original": "The judgement bubble",
+          "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
+          "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
+          "title_zh": "德国电信如何将对话变成联系",
+          "title_en": "How Deutsche Telekom turns conversation into connection",
+          "title_original": "How Deutsche Telekom turns conversation into connection",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-judgement-bubble",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z"
+          "published_at": "2026-12-16T00:00:00Z"
         }
       ],
       "source_count": 1,
@@ -198,31 +198,31 @@
       ],
       "items": [
         {
-          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-          "title": "The judgement bubble",
-          "title_zh": null,
-          "title_en": "The judgement bubble",
-          "title_original": "The judgement bubble",
+          "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
+          "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
+          "title_zh": "德国电信如何将对话变成联系",
+          "title_en": "How Deutsche Telekom turns conversation into connection",
+          "title_original": "How Deutsche Telekom turns conversation into connection",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-judgement-bubble",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z"
+          "published_at": "2026-12-16T00:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8343,
-      "importance": 0.8343,
-      "importance_score": 0.8343,
+      "score": 0.8225,
+      "importance": 0.8225,
+      "importance_score": 0.8225,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9014,
+        "recency": 0.836,
         "story_heat": 0.0
       },
       "category": "official",
@@ -231,17 +231,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T18:00:00Z",
-      "latest_at": "2026-12-15T18:00:00Z",
+      "earliest_at": "2026-12-16T00:00:00Z",
+      "latest_at": "2026-12-16T00:00:00Z",
       "primary_item": {
-        "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-        "title": "The judgement bubble",
-        "title_zh": null,
-        "title_en": "The judgement bubble",
-        "title_original": "The judgement bubble",
+        "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
+        "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
+        "title_zh": "德国电信如何将对话变成联系",
+        "title_en": "How Deutsche Telekom turns conversation into connection",
+        "title_original": "How Deutsche Telekom turns conversation into connection",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/the-judgement-bubble",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -249,7 +249,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
@@ -297,15 +297,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8331,
-      "importance": 0.8331,
-      "importance_score": 0.8331,
+      "score": 0.809,
+      "importance": 0.809,
+      "importance_score": 0.809,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.895,
+        "recency": 0.7611,
         "story_heat": 0.0
       },
       "category": "official",
@@ -332,7 +332,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
@@ -380,15 +380,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8296,
-      "importance": 0.8296,
-      "importance_score": 0.8296,
+      "score": 0.8061,
+      "importance": 0.8061,
+      "importance_score": 0.8061,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8758,
+        "recency": 0.7448,
         "story_heat": 0.0
       },
       "category": "official",
@@ -415,7 +415,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
@@ -463,15 +463,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8263,
-      "importance": 0.8263,
-      "importance_score": 0.8263,
+      "score": 0.802,
+      "importance": 0.802,
+      "importance_score": 0.802,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9018,
+        "recency": 0.7669,
         "story_heat": 0.0
       },
       "category": "official",
@@ -498,7 +498,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
@@ -546,15 +546,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8432,
-      "importance": 0.8432,
-      "importance_score": 0.8432,
+      "score": 0.8197,
+      "importance": 0.8197,
+      "importance_score": 0.8197,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8732,
+        "recency": 0.7426,
         "story_heat": 0.0
       },
       "category": "official",
@@ -581,30 +581,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
-      "story_id": "story_24a38e79f418",
-      "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "story_id": "story_379079acd816",
+      "title": "秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "8512c4add8ac78c46b5e92de43b1b3225175f4a3",
-          "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
-          "title_zh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供",
-          "title_en": "Kimi K3.1 Pro is now available in GitHub Copilot",
-          "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
+          "id": "29ae261bebc840fbde8aa3d7ffbd58681c98ffea",
+          "title": "秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens",
+          "title_zh": "秘密扫描为 Datadog 和西门子添加探测器",
+          "title_en": "Secret scanning adds detectors for Datadog and Siemens",
+          "title_original": "Secret scanning adds detectors for Datadog and Siemens",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T21:31:11Z"
+          "published_at": "2026-12-16T02:20:04Z"
         }
       ],
       "source_count": 1,
@@ -613,31 +613,31 @@
       ],
       "items": [
         {
-          "id": "8512c4add8ac78c46b5e92de43b1b3225175f4a3",
-          "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
-          "title_zh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供",
-          "title_en": "Kimi K3.1 Pro is now available in GitHub Copilot",
-          "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
+          "id": "29ae261bebc840fbde8aa3d7ffbd58681c98ffea",
+          "title": "秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens",
+          "title_zh": "秘密扫描为 Datadog 和西门子添加探测器",
+          "title_en": "Secret scanning adds detectors for Datadog and Siemens",
+          "title_original": "Secret scanning adds detectors for Datadog and Siemens",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T21:31:11Z"
+          "published_at": "2026-12-16T02:20:04Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8427,
-      "importance": 0.8427,
-      "importance_score": 0.8427,
+      "score": 0.8196,
+      "importance": 0.8196,
+      "importance_score": 0.8196,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9484,
+        "ai_relevance": 0.87,
+        "recency": 0.8647,
         "story_heat": 0.0
       },
       "category": "official",
@@ -646,17 +646,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T21:31:11Z",
-      "latest_at": "2026-12-15T21:31:11Z",
+      "earliest_at": "2026-12-16T02:20:04Z",
+      "latest_at": "2026-12-16T02:20:04Z",
       "primary_item": {
-        "id": "8512c4add8ac78c46b5e92de43b1b3225175f4a3",
-        "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
-        "title_zh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供",
-        "title_en": "Kimi K3.1 Pro is now available in GitHub Copilot",
-        "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "id": "29ae261bebc840fbde8aa3d7ffbd58681c98ffea",
+        "title": "秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens",
+        "title_zh": "秘密扫描为 Datadog 和西门子添加探测器",
+        "title_en": "Secret scanning adds detectors for Datadog and Siemens",
+        "title_original": "Secret scanning adds detectors for Datadog and Siemens",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+        "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -664,26 +664,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
-      "story_id": "story_abb7e8b221c8",
-      "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "story_id": "story_d19a1a1d8a1f",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "primary_url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-          "title_zh": "动态奇怪的机器编程",
-          "title_en": "Dynamic Weird Machine Programming",
-          "title_original": "Dynamic Weird Machine Programming",
+          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+          "title": "The judgement bubble",
+          "title_zh": null,
+          "title_en": "The judgement bubble",
+          "title_original": "The judgement bubble",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "url": "https://openai.com/index/the-judgement-bubble",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -696,14 +696,14 @@
       ],
       "items": [
         {
-          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-          "title_zh": "动态奇怪的机器编程",
-          "title_en": "Dynamic Weird Machine Programming",
-          "title_original": "Dynamic Weird Machine Programming",
+          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+          "title": "The judgement bubble",
+          "title_zh": null,
+          "title_en": "The judgement bubble",
+          "title_original": "The judgement bubble",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "url": "https://openai.com/index/the-judgement-bubble",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -712,15 +712,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8343,
-      "importance": 0.8343,
-      "importance_score": 0.8343,
+      "score": 0.81,
+      "importance": 0.81,
+      "importance_score": 0.81,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9014,
+        "recency": 0.7666,
         "story_heat": 0.0
       },
       "category": "official",
@@ -732,14 +732,14 @@
       "earliest_at": "2026-12-15T18:00:00Z",
       "latest_at": "2026-12-15T18:00:00Z",
       "primary_item": {
-        "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-        "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-        "title_zh": "动态奇怪的机器编程",
-        "title_en": "Dynamic Weird Machine Programming",
-        "title_original": "Dynamic Weird Machine Programming",
+        "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+        "title": "The judgement bubble",
+        "title_zh": null,
+        "title_en": "The judgement bubble",
+        "title_original": "The judgement bubble",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "url": "https://openai.com/index/the-judgement-bubble",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -747,7 +747,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
@@ -795,15 +795,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8263,
-      "importance": 0.8263,
-      "importance_score": 0.8263,
+      "score": 0.802,
+      "importance": 0.802,
+      "importance_score": 0.802,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9014,
+        "recency": 0.7666,
         "story_heat": 0.0
       },
       "category": "official",
@@ -830,113 +830,112 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
-      "story_id": "story_364d63b2112b",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "primary_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
+      "story_id": "story_49409f351b08",
+      "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+      "url": "https://www.aibase.com/news/32933",
+      "primary_url": "https://www.aibase.com/news/32933",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "ce8ce3019c822fc7ec442a316bfbbb6b1d8b9e89",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "title_zh": null,
-          "title_en": "Gemini Decision 2: A frontier decision model",
-          "title_original": "Gemini Decision 2: A frontier decision model",
+          "id": "15d97625c8492f249035253f7f226e826334e457",
+          "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+          "title_zh": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+          "title_en": null,
+          "title_original": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T09:55:26Z"
+          "url": "https://www.aibase.com/news/32933",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T12:24:16.345780Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google DeepMind"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "ce8ce3019c822fc7ec442a316bfbbb6b1d8b9e89",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "title_zh": null,
-          "title_en": "Gemini Decision 2: A frontier decision model",
-          "title_original": "Gemini Decision 2: A frontier decision model",
+          "id": "15d97625c8492f249035253f7f226e826334e457",
+          "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+          "title_zh": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+          "title_en": null,
+          "title_original": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T09:55:26Z"
+          "url": "https://www.aibase.com/news/32933",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T12:24:16.345780Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8164,
-      "importance": 0.8164,
-      "importance_score": 0.8164,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8022,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T09:55:26Z",
-      "latest_at": "2026-12-15T09:55:26Z",
+      "earliest_at": "2026-12-16T12:24:16.345780Z",
+      "latest_at": "2026-12-16T12:24:16.345780Z",
       "primary_item": {
-        "id": "ce8ce3019c822fc7ec442a316bfbbb6b1d8b9e89",
-        "title": "Gemini Decision 2: A frontier decision model",
-        "title_zh": null,
-        "title_en": "Gemini Decision 2: A frontier decision model",
-        "title_original": "Gemini Decision 2: A frontier decision model",
+        "id": "15d97625c8492f249035253f7f226e826334e457",
+        "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+        "title_zh": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+        "title_en": null,
+        "title_original": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/32933",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
-      "story_id": "story_880fa6d66edb",
-      "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "story_id": "story_c52541a6b065",
+      "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
-          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-          "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
-          "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-          "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
+          "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
+          "title_zh": "按需秘密扫描扩展到 VS Code Chat",
+          "title_en": "On-demand secret scanning expands to VS Code Chat",
+          "title_original": "On-demand secret scanning expands to VS Code Chat",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T21:10:27Z"
+          "published_at": "2026-12-16T02:12:13Z"
         }
       ],
       "source_count": 1,
@@ -945,31 +944,31 @@
       ],
       "items": [
         {
-          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
-          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-          "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
-          "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-          "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
+          "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
+          "title_zh": "按需秘密扫描扩展到 VS Code Chat",
+          "title_en": "On-demand secret scanning expands to VS Code Chat",
+          "title_original": "On-demand secret scanning expands to VS Code Chat",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T21:10:27Z"
+          "published_at": "2026-12-16T02:12:13Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8399,
-      "importance": 0.8399,
-      "importance_score": 0.8399,
+      "score": 0.8193,
+      "importance": 0.8193,
+      "importance_score": 0.8193,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.9,
-        "recency": 0.9437,
+        "ai_relevance": 0.87,
+        "recency": 0.863,
         "story_heat": 0.0
       },
       "category": "official",
@@ -978,17 +977,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T21:10:27Z",
-      "latest_at": "2026-12-15T21:10:27Z",
+      "earliest_at": "2026-12-16T02:12:13Z",
+      "latest_at": "2026-12-16T02:12:13Z",
       "primary_item": {
-        "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
-        "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-        "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
-        "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-        "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
+        "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
+        "title_zh": "按需秘密扫描扩展到 VS Code Chat",
+        "title_en": "On-demand secret scanning expands to VS Code Chat",
+        "title_original": "On-demand secret scanning expands to VS Code Chat",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+        "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -996,7 +995,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
@@ -1044,15 +1043,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8359,
-      "importance": 0.8359,
-      "importance_score": 0.8359,
+      "score": 0.8126,
+      "importance": 0.8126,
+      "importance_score": 0.8126,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.866,
+        "recency": 0.7364,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1079,30 +1078,113 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
-      "story_id": "story_47fed604d87d",
-      "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-      "url": "https://www.aibase.com/news/32914",
-      "primary_url": "https://www.aibase.com/news/32914",
+      "story_id": "story_abb7e8b221c8",
+      "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+          "title_zh": "动态奇怪的机器编程",
+          "title_en": "Dynamic Weird Machine Programming",
+          "title_original": "Dynamic Weird Machine Programming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+          "title_zh": "动态奇怪的机器编程",
+          "title_en": "Dynamic Weird Machine Programming",
+          "title_original": "Dynamic Weird Machine Programming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.81,
+      "importance": 0.81,
+      "importance_score": 0.81,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7666,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T18:00:00Z",
+      "latest_at": "2026-12-15T18:00:00Z",
+      "primary_item": {
+        "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+        "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+        "title_zh": "动态奇怪的机器编程",
+        "title_en": "Dynamic Weird Machine Programming",
+        "title_original": "Dynamic Weird Machine Programming",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T12:29:25.038723Z"
+      }
+    },
+    {
+      "story_id": "story_beef52ece455",
+      "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+      "url": "https://www.aibase.com/news/32934",
+      "primary_url": "https://www.aibase.com/news/32934",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1ef246920bf534d79851cf1bc73f235bf43686fb",
-          "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-          "title_zh": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "id": "26ed08fdb6671d42672f0d056b9a863518adf186",
+          "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+          "title_zh": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
           "title_en": null,
-          "title_original": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "title_original": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32914",
+          "url": "https://www.aibase.com/news/32934",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T01:11:07.810699Z"
+          "published_at": "2026-12-16T12:24:16.345780Z"
         }
       ],
       "source_count": 1,
@@ -1111,18 +1193,18 @@
       ],
       "items": [
         {
-          "id": "1ef246920bf534d79851cf1bc73f235bf43686fb",
-          "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-          "title_zh": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "id": "26ed08fdb6671d42672f0d056b9a863518adf186",
+          "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+          "title_zh": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
           "title_en": null,
-          "title_original": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "title_original": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32914",
+          "url": "https://www.aibase.com/news/32934",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T01:11:07.810699Z"
+          "published_at": "2026-12-16T12:24:16.345780Z"
         }
       ],
       "item_count": 1,
@@ -1143,17 +1225,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T01:11:07.810699Z",
-      "latest_at": "2026-12-16T01:11:07.810699Z",
+      "earliest_at": "2026-12-16T12:24:16.345780Z",
+      "latest_at": "2026-12-16T12:24:16.345780Z",
       "primary_item": {
-        "id": "1ef246920bf534d79851cf1bc73f235bf43686fb",
-        "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-        "title_zh": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+        "id": "26ed08fdb6671d42672f0d056b9a863518adf186",
+        "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+        "title_zh": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
         "title_en": null,
-        "title_original": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+        "title_original": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32914",
+        "url": "https://www.aibase.com/news/32934",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1161,7 +1243,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
@@ -1209,15 +1291,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8194,
-      "importance": 0.8194,
-      "importance_score": 0.8194,
+      "score": 0.7961,
+      "importance": 0.7961,
+      "importance_score": 0.7961,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8632,
+        "recency": 0.7341,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1244,113 +1326,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
-      "story_id": "story_275269d34b45",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "primary_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "title_zh": null,
-          "title_en": "How Meesho lets AI clear low-risk pull requests",
-          "title_original": "How Meesho lets AI clear low-risk pull requests",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T08:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "title_zh": null,
-          "title_en": "How Meesho lets AI clear low-risk pull requests",
-          "title_original": "How Meesho lets AI clear low-risk pull requests",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T08:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8124,
-      "importance": 0.8124,
-      "importance_score": 0.8124,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7802,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T08:00:00Z",
-      "latest_at": "2026-12-15T08:00:00Z",
-      "primary_item": {
-        "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
-        "title": "How Meesho lets AI clear low-risk pull requests",
-        "title_zh": null,
-        "title_en": "How Meesho lets AI clear low-risk pull requests",
-        "title_original": "How Meesho lets AI clear low-risk pull requests",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
-      }
-    },
-    {
-      "story_id": "story_bce849a1bf4e",
-      "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "story_id": "story_05328842237c",
+      "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-          "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-          "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
-          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
-          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+          "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
+          "title_en": "GitHub Copilot models deprecated on December 14, 2026",
+          "title_original": "GitHub Copilot models deprecated on December 14, 2026",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z"
+          "published_at": "2026-12-15T21:59:30Z"
         }
       ],
       "source_count": 1,
@@ -1359,31 +1358,31 @@
       ],
       "items": [
         {
-          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-          "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-          "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
-          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
-          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+          "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
+          "title_en": "GitHub Copilot models deprecated on December 14, 2026",
+          "title_original": "GitHub Copilot models deprecated on December 14, 2026",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z"
+          "published_at": "2026-12-15T21:59:30Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.835,
-      "importance": 0.835,
-      "importance_score": 0.835,
+      "score": 0.8182,
+      "importance": 0.8182,
+      "importance_score": 0.8182,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.8721,
+        "ai_relevance": 0.91,
+        "recency": 0.8121,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1392,17 +1391,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
+      "earliest_at": "2026-12-15T21:59:30Z",
+      "latest_at": "2026-12-15T21:59:30Z",
       "primary_item": {
-        "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-        "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-        "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
-        "title_en": "GitHub Copilot now supports computer use in cloud sessions",
-        "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+        "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
+        "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+        "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
+        "title_en": "GitHub Copilot models deprecated on December 14, 2026",
+        "title_original": "GitHub Copilot models deprecated on December 14, 2026",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -1410,30 +1409,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
-      "story_id": "story_f9b40f0b5b3f",
-      "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-      "url": "https://www.aibase.com/news/32916",
-      "primary_url": "https://www.aibase.com/news/32916",
+      "story_id": "story_68704f63668b",
+      "title": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+      "url": "https://www.aibase.com/news/32932",
+      "primary_url": "https://www.aibase.com/news/32932",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "29c74094d91c46461cc61c0ac0af5acd388450d3",
-          "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-          "title_zh": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
+          "id": "9bcd1b4a26fcc99087869fb335080d8574821080",
+          "title": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+          "title_zh": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
           "title_en": null,
-          "title_original": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
+          "title_original": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32916",
+          "url": "https://www.aibase.com/news/32932",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T01:11:07.810699Z"
+          "published_at": "2026-12-16T12:24:16.345780Z"
         }
       ],
       "source_count": 1,
@@ -1442,18 +1441,18 @@
       ],
       "items": [
         {
-          "id": "29c74094d91c46461cc61c0ac0af5acd388450d3",
-          "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-          "title_zh": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
+          "id": "9bcd1b4a26fcc99087869fb335080d8574821080",
+          "title": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+          "title_zh": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
           "title_en": null,
-          "title_original": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
+          "title_original": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32916",
+          "url": "https://www.aibase.com/news/32932",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T01:11:07.810699Z"
+          "published_at": "2026-12-16T12:24:16.345780Z"
         }
       ],
       "item_count": 1,
@@ -1474,17 +1473,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T01:11:07.810699Z",
-      "latest_at": "2026-12-16T01:11:07.810699Z",
+      "earliest_at": "2026-12-16T12:24:16.345780Z",
+      "latest_at": "2026-12-16T12:24:16.345780Z",
       "primary_item": {
-        "id": "29c74094d91c46461cc61c0ac0af5acd388450d3",
-        "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-        "title_zh": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
+        "id": "9bcd1b4a26fcc99087869fb335080d8574821080",
+        "title": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+        "title_zh": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
         "title_en": null,
-        "title_original": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
+        "title_original": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32916",
+        "url": "https://www.aibase.com/news/32932",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1492,7 +1491,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
@@ -1540,15 +1539,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8172,
-      "importance": 0.8172,
-      "importance_score": 0.8172,
+      "score": 0.7942,
+      "importance": 0.7942,
+      "importance_score": 0.7942,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8508,
+        "recency": 0.7236,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1575,63 +1574,63 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     },
     {
-      "story_id": "story_8261582bc7a2",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "primary_url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI News",
+      "story_id": "story_24a38e79f418",
+      "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "title_zh": null,
-          "title_en": "AI use is accelerating. So is the gap between companies.",
-          "title_original": "AI use is accelerating. So is the gap between companies.",
+          "id": "8512c4add8ac78c46b5e92de43b1b3225175f4a3",
+          "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
+          "title_zh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供",
+          "title_en": "Kimi K3.1 Pro is now available in GitHub Copilot",
+          "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "source": "OpenAI News",
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T06:00:00Z"
+          "published_at": "2026-12-15T21:31:11Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "title_zh": null,
-          "title_en": "AI use is accelerating. So is the gap between companies.",
-          "title_original": "AI use is accelerating. So is the gap between companies.",
+          "id": "8512c4add8ac78c46b5e92de43b1b3225175f4a3",
+          "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
+          "title_zh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供",
+          "title_en": "Kimi K3.1 Pro is now available in GitHub Copilot",
+          "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "source": "OpenAI News",
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T06:00:00Z"
+          "published_at": "2026-12-15T21:31:11Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8084,
-      "importance": 0.8084,
-      "importance_score": 0.8084,
+      "score": 0.8172,
+      "importance": 0.8172,
+      "importance_score": 0.8172,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.758,
+        "recency": 0.8066,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1640,25 +1639,25 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T06:00:00Z",
-      "latest_at": "2026-12-15T06:00:00Z",
+      "earliest_at": "2026-12-15T21:31:11Z",
+      "latest_at": "2026-12-15T21:31:11Z",
       "primary_item": {
-        "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-        "title": "AI use is accelerating. So is the gap between companies.",
-        "title_zh": null,
-        "title_en": "AI use is accelerating. So is the gap between companies.",
-        "title_original": "AI use is accelerating. So is the gap between companies.",
+        "id": "8512c4add8ac78c46b5e92de43b1b3225175f4a3",
+        "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
+        "title_zh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供",
+        "title_en": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/enterprise-ai-in-2027",
-        "source": "OpenAI News",
+        "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T01:15:35.499462Z"
+        "scored_at": "2026-12-16T12:29:25.038723Z"
       }
     }
   ]
