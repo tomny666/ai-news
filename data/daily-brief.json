@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T00:48:23.181561Z",
+  "generated_at": "2026-12-27T07:14:33.100267Z",
   "window_hours": 24,
-  "total_items": 7,
+  "total_items": 8,
   "items": [
     {
       "story_id": "story_62ace855bc18",
@@ -48,15 +48,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8417,
-      "importance": 0.8417,
-      "importance_score": 0.8417,
+      "score": 0.8266,
+      "importance": 0.8266,
+      "importance_score": 0.8266,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9427,
+        "recency": 0.859,
         "story_heat": 0.0
       },
       "category": "official",
@@ -83,7 +83,89 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T00:52:12.188861Z"
+        "scored_at": "2026-12-27T07:18:29.108791Z"
+      }
+    },
+    {
+      "story_id": "story_692eb2783766",
+      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+      "source": "Daily Digest",
+      "source_name": "AI HubToday",
+      "sources": [
+        {
+          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
+          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-27T03:33:35Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Daily Digest"
+      ],
+      "items": [
+        {
+          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
+          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-27T03:33:35Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7583,
+      "importance": 0.7583,
+      "importance_score": 0.7583,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9482,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-27T03:33:35Z",
+      "latest_at": "2026-12-27T03:33:35Z",
+      "primary_item": {
+        "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
+        "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "title_en": null,
+        "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+        "source": "Daily Digest",
+        "source_name": "AI HubToday"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T07:18:29.108791Z"
       }
     },
     {
@@ -189,15 +271,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5607,
-      "importance": 0.5607,
-      "importance_score": 0.5607,
+      "score": 0.5456,
+      "importance": 0.5456,
+      "importance_score": 0.5456,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9437,
+        "recency": 0.86,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -222,7 +304,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T00:52:12.188861Z"
+        "scored_at": "2026-12-27T07:18:29.108791Z"
+      }
+    },
+    {
+      "story_id": "story_97679ed5dd68",
+      "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+      "url": "https://osaidefense.org",
+      "primary_url": "https://osaidefense.org",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
+          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://osaidefense.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:16:32Z"
+        },
+        {
+          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
+          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
+          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070257",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:16:32Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
+          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://osaidefense.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:16:32Z"
+        },
+        {
+          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
+          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
+          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070257",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:16:32Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5383,
+      "importance": 0.5383,
+      "importance_score": 0.5383,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9581,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T04:16:32Z",
+      "latest_at": "2026-12-27T04:16:32Z",
+      "primary_item": {
+        "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+        "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+        "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
+        "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
+        "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://osaidefense.org",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T07:18:29.108791Z"
       }
     },
     {
@@ -248,7 +440,7 @@
           "published_at": "2026-12-26T17:19:49.725000Z"
         },
         {
-          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
+          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
           "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
           "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -256,9 +448,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-26T16:19:19Z"
         },
         {
@@ -278,7 +470,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "epoch.ai",
         "hackernews"
       ],
@@ -298,7 +490,7 @@
           "published_at": "2026-12-26T17:19:49.725000Z"
         },
         {
-          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
+          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
           "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
           "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -306,9 +498,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-26T16:19:19Z"
         },
         {
@@ -328,15 +520,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5524,
-      "importance": 0.5524,
-      "importance_score": 0.5524,
+      "score": 0.538,
+      "importance": 0.538,
+      "importance_score": 0.538,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8977,
+        "recency": 0.818,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -361,7 +553,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T00:52:12.188861Z"
+        "scored_at": "2026-12-27T07:18:29.108791Z"
       }
     },
     {
@@ -467,15 +659,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5505,
-      "importance": 0.5505,
-      "importance_score": 0.5505,
+      "score": 0.5364,
+      "importance": 0.5364,
+      "importance_score": 0.5364,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8874,
+        "recency": 0.8087,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -500,146 +692,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T00:52:12.188861Z"
+        "scored_at": "2026-12-27T07:18:29.108791Z"
       }
     },
     {
-      "story_id": "story_9c4d68aa7cec",
-      "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source": "www.science.org",
+      "story_id": "story_375f5e3f9318",
+      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "www.biometricupdate.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
+          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
           "title_en": null,
-          "title_original": "患者抵触时，大语言模型放弃安全的医疗建议",
+          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "www.science.org",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "www.biometricupdate.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-26T13:36:49.094000Z"
+          "published_at": "2026-12-27T02:55:38.352000Z"
         },
         {
-          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-26T06:21:09Z"
-        },
-        {
-          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
-          "title": "LLM在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "LLM在患者抵制下放弃安全医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51058031",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T06:21:09Z"
+          "published_at": "2026-12-26T23:38:35Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热",
-        "hackernews",
-        "www.science.org"
+        "www.biometricupdate.com"
       ],
       "items": [
         {
-          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
+          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
           "title_en": null,
-          "title_original": "患者抵触时，大语言模型放弃安全的医疗建议",
+          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "www.science.org",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "www.biometricupdate.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-26T13:36:49.094000Z"
+          "published_at": "2026-12-27T02:55:38.352000Z"
         },
         {
-          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-26T06:21:09Z"
-        },
-        {
-          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
-          "title": "LLM在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "LLM在患者抵制下放弃安全医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51058031",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T06:21:09Z"
+          "published_at": "2026-12-26T23:38:35Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5439,
-      "importance": 0.5439,
-      "importance_score": 0.5439,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5349,
+      "importance": 0.5349,
+      "importance_score": 0.5349,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8508,
-        "story_heat": 0.5
+        "recency": 0.9396,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T06:21:09Z",
-      "latest_at": "2026-12-26T13:36:49.094000Z",
+      "earliest_at": "2026-12-26T23:38:35Z",
+      "latest_at": "2026-12-27T02:55:38.352000Z",
       "primary_item": {
-        "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-        "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-        "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
+        "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+        "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+        "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
         "title_en": null,
-        "title_original": "患者抵触时，大语言模型放弃安全的医疗建议",
+        "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-        "source": "www.science.org",
+        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "source": "www.biometricupdate.com",
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T00:52:12.188861Z"
+        "scored_at": "2026-12-27T07:18:29.108791Z"
       }
     },
     {
@@ -716,15 +879,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5407,
-      "importance": 0.5407,
-      "importance_score": 0.5407,
+      "score": 0.5252,
+      "importance": 0.5252,
+      "importance_score": 0.5252,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9717,
+        "recency": 0.8855,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -749,117 +912,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T00:52:12.188861Z"
-      }
-    },
-    {
-      "story_id": "story_d8cdae7c3d5a",
-      "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "primary_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T01:55:21Z"
-        },
-        {
-          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51056347",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T01:55:21Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T01:55:21Z"
-        },
-        {
-          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51056347",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T01:55:21Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4951,
-      "importance": 0.4951,
-      "importance_score": 0.4951,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7186,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T01:55:21Z",
-      "latest_at": "2026-12-26T01:55:21Z",
-      "primary_item": {
-        "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
-        "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-        "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-        "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-        "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 0,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T00:52:12.188861Z"
+        "scored_at": "2026-12-27T07:18:29.108791Z"
       }
     }
   ]
