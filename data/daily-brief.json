@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:14:02.597231Z",
+  "generated_at": "2027-01-02T13:47:18.709976Z",
   "window_hours": 24,
   "total_items": 12,
   "items": [
@@ -106,15 +106,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6198,
-      "importance": 0.6198,
-      "importance_score": 0.6198,
+      "score": 0.6028,
+      "importance": 0.6028,
+      "importance_score": 0.6028,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.9135,
+        "recency": 0.8191,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -139,7 +139,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
+        "scored_at": "2027-01-02T13:51:20.196232Z"
       }
     },
     {
@@ -216,15 +216,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5965,
-      "importance": 0.5965,
-      "importance_score": 0.5965,
+      "score": 0.5812,
+      "importance": 0.5812,
+      "importance_score": 0.5812,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.58,
         "ai_relevance": 0.71,
-        "recency": 0.8254,
+        "recency": 0.7401,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -249,7 +249,256 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
+        "scored_at": "2027-01-02T13:51:20.196232Z"
+      }
+    },
+    {
+      "story_id": "story_f20d2a88586d",
+      "title": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "primary_url": "https://spacexsi.com/legal/terms-of-service",
+      "source": "spacexsi.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b1d1502774582ff22806ce33e0edc70064dd63e2",
+          "title": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+          "title_zh": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+          "title_en": null,
+          "title_original": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spacexsi.com/legal/terms-of-service",
+          "source": "spacexsi.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T09:47:33.652000Z"
+        },
+        {
+          "id": "52fd0d6333a6064616d6905727800abc8fbec931",
+          "title": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利 / Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "title_zh": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+          "title_en": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "title_original": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spacexsi.com/legal/terms-of-service",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T21:44:14Z"
+        },
+        {
+          "id": "7252edc32bd7323b7c883a53b747c7c735f95f56",
+          "title": "Grok TOU 主张不可撤销的使用、复制和重新分发您的作品的权利 / Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "title_zh": "Grok TOU 主张不可撤销的使用、复制和重新分发您的作品的权利",
+          "title_en": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "title_original": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51152617",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T21:44:14Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "spacexsi.com"
+      ],
+      "items": [
+        {
+          "id": "b1d1502774582ff22806ce33e0edc70064dd63e2",
+          "title": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+          "title_zh": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+          "title_en": null,
+          "title_original": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spacexsi.com/legal/terms-of-service",
+          "source": "spacexsi.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T09:47:33.652000Z"
+        },
+        {
+          "id": "52fd0d6333a6064616d6905727800abc8fbec931",
+          "title": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利 / Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "title_zh": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+          "title_en": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "title_original": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spacexsi.com/legal/terms-of-service",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T21:44:14Z"
+        },
+        {
+          "id": "7252edc32bd7323b7c883a53b747c7c735f95f56",
+          "title": "Grok TOU 主张不可撤销的使用、复制和重新分发您的作品的权利 / Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "title_zh": "Grok TOU 主张不可撤销的使用、复制和重新分发您的作品的权利",
+          "title_en": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "title_original": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51152617",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T21:44:14Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5607,
+      "importance": 0.5607,
+      "importance_score": 0.5607,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9439,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T21:44:14Z",
+      "latest_at": "2027-01-02T09:47:33.652000Z",
+      "primary_item": {
+        "id": "b1d1502774582ff22806ce33e0edc70064dd63e2",
+        "title": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+        "title_zh": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+        "title_en": null,
+        "title_original": "Grok 服务条款声称拥有使用、复制和再分发你作品的不可撤销权利",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://spacexsi.com/legal/terms-of-service",
+        "source": "spacexsi.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T13:51:20.196232Z"
+      }
+    },
+    {
+      "story_id": "story_d0c67c175098",
+      "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "primary_url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "c909d6ac40f33400d812cdec798f812275c2308c",
+          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_zh": "代理人工智能时代的新手计算和编程教学",
+          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T11:48:35Z"
+        },
+        {
+          "id": "6ff43f7dbba61df1259760d1ff32d0672e6b7707",
+          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_zh": "代理人工智能时代的新手计算和编程教学",
+          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51159069",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T11:48:35Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c909d6ac40f33400d812cdec798f812275c2308c",
+          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_zh": "代理人工智能时代的新手计算和编程教学",
+          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T11:48:35Z"
+        },
+        {
+          "id": "6ff43f7dbba61df1259760d1ff32d0672e6b7707",
+          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_zh": "代理人工智能时代的新手计算和编程教学",
+          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51159069",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T11:48:35Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5407,
+      "importance": 0.5407,
+      "importance_score": 0.5407,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9718,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-02T11:48:35Z",
+      "latest_at": "2027-01-02T11:48:35Z",
+      "primary_item": {
+        "id": "c909d6ac40f33400d812cdec798f812275c2308c",
+        "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+        "title_zh": "代理人工智能时代的新手计算和编程教学",
+        "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+        "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T13:51:20.196232Z"
       }
     },
     {
@@ -355,15 +604,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5578,
-      "importance": 0.5578,
-      "importance_score": 0.5578,
+      "score": 0.5405,
+      "importance": 0.5405,
+      "importance_score": 0.5405,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9276,
+        "recency": 0.8317,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -388,7 +637,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
+        "scored_at": "2027-01-02T13:51:20.196232Z"
       }
     },
     {
@@ -494,15 +743,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5558,
-      "importance": 0.5558,
-      "importance_score": 0.5558,
+      "score": 0.5387,
+      "importance": 0.5387,
+      "importance_score": 0.5387,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9167,
+        "recency": 0.8219,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -527,7 +776,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
+        "scored_at": "2027-01-02T13:51:20.196232Z"
       }
     },
     {
@@ -633,15 +882,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5442,
-      "importance": 0.5442,
-      "importance_score": 0.5442,
+      "score": 0.5283,
+      "importance": 0.5283,
+      "importance_score": 0.5283,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.852,
+        "recency": 0.7639,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -666,7 +915,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
+        "scored_at": "2027-01-02T13:51:20.196232Z"
       }
     },
     {
@@ -772,15 +1021,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5401,
-      "importance": 0.5401,
-      "importance_score": 0.5401,
+      "score": 0.5247,
+      "importance": 0.5247,
+      "importance_score": 0.5247,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8294,
+        "recency": 0.7436,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -805,7 +1054,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
+        "scored_at": "2027-01-02T13:51:20.196232Z"
       }
     },
     {
@@ -911,15 +1160,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5384,
-      "importance": 0.5384,
-      "importance_score": 0.5384,
+      "score": 0.5231,
+      "importance": 0.5231,
+      "importance_score": 0.5231,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8198,
+        "recency": 0.7351,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -944,7 +1193,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
+        "scored_at": "2027-01-02T13:51:20.196232Z"
+      }
+    },
+    {
+      "story_id": "story_c12c2a02421b",
+      "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "primary_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "04ca7f2db59847972d921433abed634a2d34d5db",
+          "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+          "title_zh": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月",
+          "title_en": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "title_original": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T04:25:13Z"
+        },
+        {
+          "id": "b25c042058056311917c43d2167a20d3104d4174",
+          "title": "Anthropic 表示，一些Claude用户数据被“无意”发送给欺诈检测供应商 / Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "title_zh": "Anthropic 表示，一些Claude用户数据被“无意”发送给欺诈检测供应商",
+          "title_en": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "title_original": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Engadget",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T22:36:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Engadget",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "04ca7f2db59847972d921433abed634a2d34d5db",
+          "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+          "title_zh": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月",
+          "title_en": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "title_original": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T04:25:13Z"
+        },
+        {
+          "id": "b25c042058056311917c43d2167a20d3104d4174",
+          "title": "Anthropic 表示，一些Claude用户数据被“无意”发送给欺诈检测供应商 / Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "title_zh": "Anthropic 表示，一些Claude用户数据被“无意”发送给欺诈检测供应商",
+          "title_en": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "title_original": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Engadget",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T22:36:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.523,
+      "importance": 0.523,
+      "importance_score": 0.523,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8735,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T22:36:00Z",
+      "latest_at": "2027-01-02T04:25:13Z",
+      "primary_item": {
+        "id": "04ca7f2db59847972d921433abed634a2d34d5db",
+        "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+        "title_zh": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月",
+        "title_en": "Anthropic shared chat titles and location data with Sift for 18 months",
+        "title_original": "Anthropic shared chat titles and location data with Sift for 18 months",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T13:51:20.196232Z"
       }
     },
     {
@@ -1021,15 +1380,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5302,
-      "importance": 0.5302,
-      "importance_score": 0.5302,
+      "score": 0.5132,
+      "importance": 0.5132,
+      "importance_score": 0.5132,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9131,
+        "recency": 0.8187,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1054,146 +1413,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
-      }
-    },
-    {
-      "story_id": "story_621b88efe810",
-      "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "primary_url": "https://github.com/openai/codex/issues/71902",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d7f26321bef67282024a0b15ced40004481e2356",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_en": null,
-          "title_original": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:00:59.493000Z"
-        },
-        {
-          "id": "9a90074e59055d881ac8074360bcd955f32ab5a8",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T07:21:10Z"
-        },
-        {
-          "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析",
-          "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51143884",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T07:21:10Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "d7f26321bef67282024a0b15ced40004481e2356",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_en": null,
-          "title_original": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:00:59.493000Z"
-        },
-        {
-          "id": "9a90074e59055d881ac8074360bcd955f32ab5a8",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T07:21:10Z"
-        },
-        {
-          "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析",
-          "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51143884",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T07:21:10Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5233,
-      "importance": 0.5233,
-      "importance_score": 0.5233,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7361,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T07:21:10Z",
-      "latest_at": "2027-01-01T09:00:59.493000Z",
-      "primary_item": {
-        "id": "d7f26321bef67282024a0b15ced40004481e2356",
-        "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-        "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-        "title_en": null,
-        "title_original": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/openai/codex/issues/71902",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
+        "scored_at": "2027-01-02T13:51:20.196232Z"
       }
     },
     {
@@ -1219,7 +1439,7 @@
           "published_at": "2027-01-01T19:56:26.639000Z"
         },
         {
-          "id": "9a13d9b518f10dd5601a0c1a62ed22c0ca3948b2",
+          "id": "abd6f7de1389a98f32893e0136aa7c3956c407fb",
           "title": "SpaceX取得所有输入Grok内容的版权 / SpaceX takes ownership of all inputs to Grok",
           "title_zh": "SpaceX取得所有输入Grok内容的版权",
           "title_en": "SpaceX takes ownership of all inputs to Grok",
@@ -1227,15 +1447,15 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T17:37:41Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "twitter.com"
       ],
       "items": [
@@ -1254,7 +1474,7 @@
           "published_at": "2027-01-01T19:56:26.639000Z"
         },
         {
-          "id": "9a13d9b518f10dd5601a0c1a62ed22c0ca3948b2",
+          "id": "abd6f7de1389a98f32893e0136aa7c3956c407fb",
           "title": "SpaceX取得所有输入Grok内容的版权 / SpaceX takes ownership of all inputs to Grok",
           "title_zh": "SpaceX取得所有输入Grok内容的版权",
           "title_en": "SpaceX takes ownership of all inputs to Grok",
@@ -1262,23 +1482,23 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T17:37:41Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5209,
-      "importance": 0.5209,
-      "importance_score": 0.5209,
+      "score": 0.5049,
+      "importance": 0.5049,
+      "importance_score": 0.5049,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8619,
+        "recency": 0.7728,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1303,227 +1523,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
-      }
-    },
-    {
-      "story_id": "story_c3a724fb75bc",
-      "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "primary_url": "https://news.ycombinator.com/item?id=51146328",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": null,
-          "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T18:36:52.749000Z"
-        },
-        {
-          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
-          "title_original": "Ask HN: What career will you switch to when AI replaces developers?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:04:49Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": null,
-          "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T18:36:52.749000Z"
-        },
-        {
-          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
-          "title_original": "Ask HN: What career will you switch to when AI replaces developers?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:04:49Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.518,
-      "importance": 0.518,
-      "importance_score": 0.518,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8455,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T13:04:49Z",
-      "latest_at": "2027-01-01T18:36:52.749000Z",
-      "primary_item": {
-        "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-        "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "title_en": null,
-        "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51146328",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
-      }
-    },
-    {
-      "story_id": "story_41ccb4a64b9c",
-      "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "primary_url": "https://news.ycombinator.com/item?id=51145835",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
-          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_en": null,
-          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:04:48.818000Z"
-        },
-        {
-          "id": "87cbd37f61640cb2241e41d397a74f91ffd431c7",
-          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
-          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_en": "Tell HN: You can't ever change your Anthropic email",
-          "title_original": "Tell HN: You can't ever change your Anthropic email",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T12:02:37Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
-          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_en": null,
-          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:04:48.818000Z"
-        },
-        {
-          "id": "87cbd37f61640cb2241e41d397a74f91ffd431c7",
-          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
-          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_en": "Tell HN: You can't ever change your Anthropic email",
-          "title_original": "Tell HN: You can't ever change your Anthropic email",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T12:02:37Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5083,
-      "importance": 0.5083,
-      "importance_score": 0.5083,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7919,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T12:02:37Z",
-      "latest_at": "2027-01-01T14:04:48.818000Z",
-      "primary_item": {
-        "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
-        "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-        "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-        "title_en": null,
-        "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51145835",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T06:18:09.176033Z"
+        "scored_at": "2027-01-02T13:51:20.196232Z"
       }
     }
   ]
